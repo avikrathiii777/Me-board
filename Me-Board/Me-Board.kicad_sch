@@ -7869,7 +7869,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.25u"
 			(at 55.88 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -7949,7 +7949,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.5u"
 			(at 147.32 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -8031,7 +8031,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 129.54 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8211,7 +8211,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.25u"
 			(at 15.24 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8453,7 +8453,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 99.06 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -8557,7 +8557,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 88.9 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -9219,7 +9219,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 48.26 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -9323,7 +9323,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_6.25u"
+		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_2.25u"
 			(at 168.91 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -9399,7 +9399,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 68.58 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -9743,7 +9743,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 119.38 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -9847,7 +9847,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 109.22 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -10029,7 +10029,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.25u"
 			(at 86.36 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -10109,7 +10109,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.5u"
 			(at 15.24 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -10191,7 +10191,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 48.26 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -10375,7 +10375,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 78.74 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -10559,7 +10559,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 149.86 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -11058,7 +11058,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 38.1 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -11162,7 +11162,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 58.42 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -11344,7 +11344,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.25u"
 			(at 76.2 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -11426,7 +11426,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 68.58 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11530,7 +11530,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 68.58 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -11633,7 +11633,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 30.1752 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -11712,7 +11712,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 241.3 85.852 90)
 			(hide yes)
 			(show_name no)
@@ -11872,7 +11872,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 129.54 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -11976,7 +11976,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 58.42 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -12316,7 +12316,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 88.9 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -12419,7 +12419,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 61.722 191.77 90)
 			(hide yes)
 			(show_name no)
@@ -12581,7 +12581,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 149.86 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -12684,7 +12684,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 18.0848 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -12766,7 +12766,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 129.54 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -12950,7 +12950,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 27.94 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -13054,7 +13054,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 88.9 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -13158,7 +13158,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 119.38 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -13259,7 +13259,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 241.3 86.868 90)
 			(hide yes)
 			(show_name no)
@@ -13418,7 +13418,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 48.26 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -13682,7 +13682,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 78.74 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -13944,7 +13944,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 99.06 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -14105,7 +14105,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "68c0c679-e587-4d7a-bfe8-605244de4449")
-		(property "Reference" "SW1"
+		(property "Reference" "BOOT1"
 			(at 58.42 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14125,7 +14125,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 58.42 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -14167,7 +14167,7 @@
 		(instances
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
-					(reference "SW1")
+					(reference "BOOT1")
 					(unit 1)
 				)
 			)
@@ -14205,7 +14205,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.25u"
 			(at 66.04 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -14447,7 +14447,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 109.22 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -14598,6 +14598,82 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_stab")
+		(at 168.91 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "79609939-4955-49a5-8091-df1d6e697376")
+		(property "Reference" "S5"
+			(at 175.26 48.1329 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Backspace"
+			(at 175.26 50.6729 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_2u"
+			(at 168.91 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cherry MX-style stabilizer"
+			(at 168.91 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "S5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 38.1 105.41 90)
 		(unit 1)
@@ -14631,7 +14707,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 38.1 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -14815,7 +14891,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 48.26 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -14919,7 +14995,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 88.9 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -15023,7 +15099,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 139.7 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -15607,7 +15683,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 69.85 187.6552 0)
 			(hide yes)
 			(show_name no)
@@ -15688,7 +15764,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 49.2252 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -16081,7 +16157,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 58.42 183.1848 0)
 			(hide yes)
 			(show_name no)
@@ -16163,7 +16239,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 129.54 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -16267,7 +16343,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 139.7 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -16371,7 +16447,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 17.78 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -16475,7 +16551,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 27.94 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -16737,7 +16813,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 27.94 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -17331,7 +17407,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 40.3352 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -17413,7 +17489,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 78.74 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -17596,7 +17672,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 143.2052 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -17678,7 +17754,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 58.42 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -17782,7 +17858,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 38.1 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -17966,7 +18042,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 17.78 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -18069,7 +18145,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 68.072 191.77 90)
 			(hide yes)
 			(show_name no)
@@ -18149,7 +18225,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.25u"
 			(at 25.4 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -18310,7 +18386,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 99.06 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -18413,7 +18489,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 20.0152 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -18735,7 +18811,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 27.94 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -18839,7 +18915,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 139.7 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -19212,7 +19288,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 109.22 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -19394,7 +19470,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 17.78 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -19498,7 +19574,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 78.74 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -19680,7 +19756,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 68.58 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -19784,7 +19860,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 17.78 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -19888,7 +19964,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 119.38 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -20071,7 +20147,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 38.4048 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -20153,7 +20229,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 38.1 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -20256,7 +20332,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 28.2448 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -20338,7 +20414,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 58.42 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -20522,7 +20598,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 68.58 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -20625,7 +20701,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 117.8052 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -20785,7 +20861,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 109.22 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -20888,7 +20964,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 44.7548 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -20970,7 +21046,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 119.38 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -21312,7 +21388,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 88.9 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -21416,7 +21492,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 78.74 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -21600,7 +21676,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_6.25u"
+		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_2.75u"
 			(at 168.91 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -21673,7 +21749,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 226.06 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -21878,7 +21954,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_6.25u"
+		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_2.25u"
 			(at 168.91 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -22033,7 +22109,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 25.0952 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -22115,7 +22191,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 38.1 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -22454,7 +22530,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 99.06 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -22558,7 +22634,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 27.94 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -22662,7 +22738,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 48.26 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -22766,7 +22842,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 17.78 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -22870,7 +22946,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 			(at 58.42 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -23130,7 +23206,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.25u"
 			(at 35.56 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -23210,7 +23286,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.75u"
 			(at 15.24 58.42 0)
 			(hide yes)
 			(show_name no)
