@@ -3856,6 +3856,12 @@
 		)
 	)
 	(junction
+		(at 161.29 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0051f4cd-9983-4fc8-9bfc-9ec0acf4eed8")
+	)
+	(junction
 		(at 19.05 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3866,6 +3872,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "033d7ca9-13bc-4df2-92ef-e1e742b3abf2")
+	)
+	(junction
+		(at 53.34 -7.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "03c2f1dc-ecf0-4076-aa7d-f61e9eda39f0")
 	)
 	(junction
 		(at 22.86 76.2)
@@ -3880,10 +3892,22 @@
 		(uuid "06a34f17-9122-47a3-9b82-0df3ad320376")
 	)
 	(junction
+		(at 12.7 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06e28f4f-8fae-43b4-83e6-5d3794b38844")
+	)
+	(junction
 		(at 43.18 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "07ef021c-03a3-4a5b-a2d6-875c2bc7ae55")
+	)
+	(junction
+		(at 83.82 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "085c92cb-ff16-47b1-8b43-da8a16e4510a")
 	)
 	(junction
 		(at 83.82 55.88)
@@ -3904,16 +3928,16 @@
 		(uuid "0966389e-bad4-4ee6-a739-d1bfd5bfbf42")
 	)
 	(junction
-		(at 134.62 15.24)
+		(at 53.34 15.24)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0b7fb4a2-3b6b-498c-9bef-d541cf384fb6")
+		(uuid "0fcbf891-3e19-423c-abba-dd280009a407")
 	)
 	(junction
-		(at 93.98 15.24)
+		(at 124.46 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "12ebaf98-9260-426f-be87-7fdff3d5243b")
+		(uuid "152808ea-6c6e-47b0-8ca3-5660ed6f5201")
 	)
 	(junction
 		(at 22.86 35.56)
@@ -3934,10 +3958,28 @@
 		(uuid "16edb3b5-4e16-462f-be4e-3ef58a62e3eb")
 	)
 	(junction
+		(at 139.7 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1753a6f7-a3c4-404c-a384-49a32b709713")
+	)
+	(junction
 		(at 38.1 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "18c9048e-79bb-44cb-a46b-70c473d8f406")
+	)
+	(junction
+		(at 78.74 5.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1a39c0be-427a-4e8c-867f-6ace81610e88")
+	)
+	(junction
+		(at 93.98 -7.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e1dd269-6779-47d1-973e-53c69156def8")
 	)
 	(junction
 		(at 78.74 88.9)
@@ -3956,6 +3998,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2009c232-8f32-4203-a3c5-642d8c055ea6")
+	)
+	(junction
+		(at 134.62 -7.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "204d297f-2d36-49d3-9ec0-45a30054b73c")
 	)
 	(junction
 		(at 88.9 48.26)
@@ -4000,16 +4048,10 @@
 		(uuid "2cc0211c-3f0d-4b21-a252-cdeef930dd90")
 	)
 	(junction
-		(at 104.14 76.2)
+		(at 144.78 -7.62)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2ed16f1d-d9c7-4d8c-bf63-0500f52b0234")
-	)
-	(junction
-		(at 33.02 15.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "32210ae2-100e-4c36-a5e6-5ce69dd52511")
+		(uuid "31f5776e-ffd8-4344-9cd2-fca470ba7a75")
 	)
 	(junction
 		(at 38.1 48.26)
@@ -4024,10 +4066,22 @@
 		(uuid "387982d3-01b2-4b0b-9c25-3f35d7b69f5b")
 	)
 	(junction
+		(at 73.66 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "38c69b90-a688-4040-922a-42ed1a11f294")
+	)
+	(junction
 		(at 99.06 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "399d5e42-0337-4e7f-9c31-c4174648a2b7")
+	)
+	(junction
+		(at 58.42 5.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3aecb4ff-339c-4819-9c6f-903618d6e7c2")
 	)
 	(junction
 		(at 53.34 55.88)
@@ -4048,10 +4102,16 @@
 		(uuid "3fb02d52-0811-4921-96ac-85ce88df4597")
 	)
 	(junction
-		(at 73.66 15.24)
+		(at 12.7 -7.62)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "43277b1d-df10-4ec8-802b-7cb656fe4a55")
+		(uuid "40f7b1a7-acf8-4d5f-89fc-fb24d74e2250")
+	)
+	(junction
+		(at 139.7 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "41d44211-5587-4a31-a6df-5db2941fc545")
 	)
 	(junction
 		(at 88.9 88.9)
@@ -4066,16 +4126,58 @@
 		(uuid "45154fb3-112a-44c4-ad37-dcf0fb2d04b1")
 	)
 	(junction
+		(at 114.3 -7.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a20efe3-0e7e-49e3-b4be-faa505577817")
+	)
+	(junction
+		(at 99.06 5.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4b86a2dc-8a09-4c62-8f8c-70156f6aee70")
+	)
+	(junction
 		(at 27.94 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4d14158a-be60-4ced-82fc-c7816b69437d")
 	)
 	(junction
+		(at 63.5 -7.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4d90e91f-2a32-4814-b816-4a8eddd55735")
+	)
+	(junction
 		(at 114.3 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4f93b358-4ab5-412c-8267-d8d4e0a3cb82")
+	)
+	(junction
+		(at 73.66 -7.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4f995698-16db-4d78-80e6-4537ce1e8e46")
+	)
+	(junction
+		(at 88.9 5.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "52c74cc1-a009-45ad-989a-a6306c6d0832")
+	)
+	(junction
+		(at 144.78 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5445ff77-999b-4778-8ec6-ade209c8bd8a")
+	)
+	(junction
+		(at 161.29 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54cbb433-6873-409b-bf25-d9a8cd3d7907")
 	)
 	(junction
 		(at 17.78 27.94)
@@ -4088,6 +4190,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "56699960-1948-4dd2-8810-c4b88b0a69f1")
+	)
+	(junction
+		(at 124.46 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a45fb57-3109-4480-9ea0-7f60b06d9273")
 	)
 	(junction
 		(at 17.78 88.9)
@@ -4108,10 +4216,22 @@
 		(uuid "5cbe0bd9-9f00-4a40-9a9f-5b7d5e0a34b2")
 	)
 	(junction
+		(at 124.46 -7.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5defeaf4-eaee-4059-8bdf-9a0d40fcd905")
+	)
+	(junction
 		(at 24.13 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "60074f9e-8bcc-4a45-b419-a3540fa65170")
+	)
+	(junction
+		(at 33.02 -7.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "61346a38-4790-4a35-812e-1c668248a46b")
 	)
 	(junction
 		(at 48.26 27.94)
@@ -4150,6 +4270,12 @@
 		(uuid "67a30444-e3db-45fe-b74a-db7fa6e8bce4")
 	)
 	(junction
+		(at 99.06 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "68e5508a-c465-48f9-a38d-2286b24b603d")
+	)
+	(junction
 		(at 68.58 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4168,10 +4294,10 @@
 		(uuid "6c2cc08d-29da-42e0-b7ae-b704479f35e4")
 	)
 	(junction
-		(at 124.46 55.88)
+		(at 38.1 5.08)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6de87a4a-96be-409c-ae4a-4e02be494ad6")
+		(uuid "6dd5bc94-f5a0-47ba-86e3-bc90db66c32a")
 	)
 	(junction
 		(at 114.3 55.88)
@@ -4186,16 +4312,22 @@
 		(uuid "71d588db-ed96-493f-b011-6f5b13824e63")
 	)
 	(junction
+		(at 104.14 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "733a2a2d-ec59-4e21-9b1c-47bcfb7d02e7")
+	)
+	(junction
+		(at 134.62 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "74a79689-e834-4a01-9ba5-3fde89780b9e")
+	)
+	(junction
 		(at 73.66 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "78857382-7816-4d87-b324-db66a8e04237")
-	)
-	(junction
-		(at 83.82 15.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7a5f59bd-c66d-45f3-ae79-c0be3b1d0165")
 	)
 	(junction
 		(at 119.38 48.26)
@@ -4204,34 +4336,16 @@
 		(uuid "7afaeecf-a6ca-424e-87f2-a3ce9cea2448")
 	)
 	(junction
+		(at 83.82 -7.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c3db604-4615-4666-bdba-2b5dafcfaddb")
+	)
+	(junction
 		(at 43.18 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7cb41040-b3bc-48ac-8749-cfed69b666ad")
-	)
-	(junction
-		(at 12.7 15.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7d7c3f39-63b9-4630-98f6-6f195ae64a35")
-	)
-	(junction
-		(at 114.3 15.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7ddfc796-d047-4814-b76e-6440ce5f839c")
-	)
-	(junction
-		(at 144.78 15.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "80aa83c2-efa2-4771-ad71-2984709f2d32")
-	)
-	(junction
-		(at 124.46 15.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "81ecb7ab-fe53-40da-8d05-735f6ac49862")
 	)
 	(junction
 		(at 139.7 48.26)
@@ -4246,6 +4360,12 @@
 		(uuid "884b7691-3a15-49a0-a153-0b4486ba3e6c")
 	)
 	(junction
+		(at 88.9 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "888f30c1-9d2f-421d-8f09-6da20c69f57f")
+	)
+	(junction
 		(at 22.86 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4258,10 +4378,10 @@
 		(uuid "89675825-56fa-488a-beeb-61adf855ccc8")
 	)
 	(junction
-		(at 43.18 15.24)
+		(at 129.54 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8aa8fd79-ac27-4170-bdae-ff6d1f33c195")
+		(uuid "8a514a4f-2cf8-4c41-a23a-198d8a802c96")
 	)
 	(junction
 		(at 237.49 99.06)
@@ -4274,6 +4394,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8b586e24-546d-4a5a-bd99-38e03fe62295")
+	)
+	(junction
+		(at 104.14 -7.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8b6b48d7-07e6-44a5-a1c1-1552622858cd")
 	)
 	(junction
 		(at 83.82 35.56)
@@ -4292,6 +4418,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "90788df2-6d3e-4c2d-81b4-734cc3a965d3")
+	)
+	(junction
+		(at 43.18 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "91111360-6195-41f3-9e60-0c9254eb53d7")
 	)
 	(junction
 		(at 99.06 68.58)
@@ -4318,6 +4450,18 @@
 		(uuid "97ac9f76-10c2-4a6a-967d-a5534339feb6")
 	)
 	(junction
+		(at 109.22 5.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9bdd71c2-9d0c-4857-8298-974ef931ef47")
+	)
+	(junction
+		(at 134.62 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9cdaebf1-bb86-49b2-a259-11229a6b39f6")
+	)
+	(junction
 		(at 99.06 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4328,6 +4472,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a17aaff0-59a4-407f-b780-fd6a742b66c3")
+	)
+	(junction
+		(at 139.7 5.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a466cfec-0a94-41a9-a4cf-669d7767948f")
 	)
 	(junction
 		(at 39.37 167.64)
@@ -4342,10 +4492,40 @@
 		(uuid "a55f56d4-ffe9-4c3b-9cb9-52d985bbe862")
 	)
 	(junction
+		(at 93.98 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a852f093-adbe-462a-b2a7-a6cbe8b1c9ab")
+	)
+	(junction
+		(at 17.78 5.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a8e40371-2ffd-4472-9f7e-0c116f74930f")
+	)
+	(junction
 		(at 88.9 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a9388563-f5e4-44a3-81f0-3814b47c6456")
+	)
+	(junction
+		(at 149.86 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a93f314f-c06f-4eb4-9ad9-0a7328958e23")
+	)
+	(junction
+		(at 134.62 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa1a6354-3fb2-457c-a089-a4861b13b13a")
+	)
+	(junction
+		(at 43.18 -7.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa391baf-fee2-46dc-afe2-b006d5a3102a")
 	)
 	(junction
 		(at 27.94 68.58)
@@ -4360,16 +4540,22 @@
 		(uuid "ab36dda7-4bef-4883-add7-499bb2572c16")
 	)
 	(junction
-		(at 134.62 55.88)
+		(at 129.54 5.08)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ad58f0d6-89ac-49d2-971d-8542957a0dbe")
+		(uuid "ad2acd26-81b5-495f-9912-ace89c31ccbd")
 	)
 	(junction
 		(at 120.65 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aeed1a9a-3103-405e-bf6e-839ddfef48ba")
+	)
+	(junction
+		(at 149.86 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "afb5f4ec-604b-4b94-9e11-d7dcfea14703")
 	)
 	(junction
 		(at 68.58 27.94)
@@ -4384,10 +4570,22 @@
 		(uuid "b1fa807e-e4f2-47db-b4fa-642c05b2b99b")
 	)
 	(junction
+		(at 124.46 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b256e893-96e0-438f-adec-ecb8a99eceec")
+	)
+	(junction
 		(at 48.26 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b4d541a5-d2e8-43f4-9e34-a91ee806cbc0")
+	)
+	(junction
+		(at 161.29 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b7f5d94b-3779-4885-b50b-eee3cd7c0d4f")
 	)
 	(junction
 		(at 53.34 35.56)
@@ -4426,6 +4624,12 @@
 		(uuid "c38258ca-5934-480e-a821-0756aa97fe0d")
 	)
 	(junction
+		(at 48.26 5.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c5b6fab8-a4d3-4ad0-89f3-138152105923")
+	)
+	(junction
 		(at 49.53 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4450,16 +4654,34 @@
 		(uuid "c877ad3d-7320-4171-9ce6-503102907bb2")
 	)
 	(junction
-		(at 63.5 15.24)
+		(at 33.02 15.24)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "cd15e365-4ad7-477f-8a9b-42a0da40e298")
+		(uuid "c99a14d9-3ac3-4601-b200-8680be910dca")
+	)
+	(junction
+		(at 22.86 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cbf86bbc-cd29-4fc1-bdd7-33be5c7b0436")
 	)
 	(junction
 		(at 214.63 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cd8bfdcd-ea31-482f-9776-3e6383d5cc67")
+	)
+	(junction
+		(at 68.58 5.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cec55592-be52-4475-8c98-80be20854fcc")
+	)
+	(junction
+		(at 161.29 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cf395df9-05e9-4cd7-8b62-dae469c5b0a7")
 	)
 	(junction
 		(at 68.58 88.9)
@@ -4492,10 +4714,10 @@
 		(uuid "d7169e42-76c3-4ce1-a805-ce5f5bc097e6")
 	)
 	(junction
-		(at 22.86 15.24)
+		(at 63.5 15.24)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d7f7e086-fa61-43de-92af-2f1eeb3e604c")
+		(uuid "d8ea7198-b61d-4c50-b5de-fe811d208a6c")
 	)
 	(junction
 		(at 48.26 166.37)
@@ -4522,16 +4744,16 @@
 		(uuid "e1bc1431-ca06-4088-89f6-35b5713cdec4")
 	)
 	(junction
-		(at 53.34 15.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e2333f76-2df7-45ba-ab1d-1b306c44c27f")
-	)
-	(junction
 		(at 237.49 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e2fd7ae5-1e45-4a87-afaa-73e9df97ca33")
+	)
+	(junction
+		(at 114.3 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e4a3dd5f-1c92-47fc-be8e-7867d7ac3bef")
 	)
 	(junction
 		(at 27.94 48.26)
@@ -4558,16 +4780,22 @@
 		(uuid "e8690f40-5e0f-43da-9b14-4c0c1de9b0e8")
 	)
 	(junction
+		(at 119.38 5.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8925e0c-b1dd-45b1-a9f8-5338a29f23b8")
+	)
+	(junction
 		(at 48.26 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f0a49e85-f677-4749-aa00-dd7daa2557ee")
 	)
 	(junction
-		(at 134.62 35.56)
+		(at 114.3 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f4199c35-d983-496f-bac1-12a7c3e392a0")
+		(uuid "f53c9997-17a3-443c-9b96-2523efa9a934")
 	)
 	(junction
 		(at 27.94 88.9)
@@ -4594,22 +4822,16 @@
 		(uuid "fb3a0aa2-9073-49c5-b698-ee1f5ee1d14f")
 	)
 	(junction
-		(at 104.14 15.24)
+		(at 104.14 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "fb8309bd-9dfe-4c94-9123-5b873f3e49cd")
+		(uuid "fcb65c1b-8713-4337-abc9-2457339af15b")
 	)
 	(junction
 		(at 142.24 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd0f4c23-e4b7-496b-a858-65e7a4fc8aed")
-	)
-	(junction
-		(at 114.3 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fd429c63-9f23-4f49-9195-5f0e79019e20")
 	)
 	(no_connect
 		(at 76.2 148.59)
@@ -4664,16 +4886,8 @@
 		(uuid "56163344-df79-41a4-832f-127b38a46835")
 	)
 	(no_connect
-		(at 121.92 184.15)
-		(uuid "566bdb10-d6c4-4a00-a55a-e0e1d6433202")
-	)
-	(no_connect
 		(at 124.46 148.59)
 		(uuid "623cd247-7754-4e90-95b9-903706c468d8")
-	)
-	(no_connect
-		(at 124.46 184.15)
-		(uuid "74b2d1cb-de2e-42a4-ae2a-ea8f1edd065f")
 	)
 	(no_connect
 		(at 111.76 148.59)
@@ -4728,10 +4942,6 @@
 		(uuid "e5935075-bae2-4c4b-9f22-88d2af0ce044")
 	)
 	(no_connect
-		(at 71.12 148.59)
-		(uuid "e9810d95-0031-4c33-9a3a-4deb37d6e2b0")
-	)
-	(no_connect
 		(at 104.14 148.59)
 		(uuid "f92f75dd-aa59-407c-aada-6a7ef2186a3c")
 	)
@@ -4757,6 +4967,26 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 88.9) (xy 139.7 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "023362de-630c-4f4e-b37a-9dca7be81ab3")
+	)
+	(wire
+		(pts
+			(xy 38.1 5.08) (xy 48.26 5.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02e19b3f-e1f6-4a21-88f3-1e60e73c0730")
+	)
+	(wire
+		(pts
 			(xy 22.86 15.24) (xy 22.86 35.56)
 		)
 		(stroke
@@ -4764,6 +4994,16 @@
 			(type default)
 		)
 		(uuid "030ba47b-0f13-4030-bf76-1ecab4b255e5")
+	)
+	(wire
+		(pts
+			(xy 93.98 -7.62) (xy 93.98 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06601061-c053-4680-a8dd-11553b953ce2")
 	)
 	(wire
 		(pts
@@ -4784,6 +5024,16 @@
 			(type default)
 		)
 		(uuid "087eb256-1fb3-4ba5-ba23-5b2e26f5bdd0")
+	)
+	(wire
+		(pts
+			(xy 73.66 96.52) (xy 73.66 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08ab7c97-4763-4960-a1d6-0013cca8129a")
 	)
 	(wire
 		(pts
@@ -4817,13 +5067,13 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 92.71) (xy 104.14 76.2)
+			(xy 99.06 109.22) (xy 109.22 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0a3aff87-121e-456c-b112-df9717bb9a2a")
+		(uuid "099239a6-8b91-4441-9ede-9832bec1cf58")
 	)
 	(wire
 		(pts
@@ -4867,16 +5117,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 96.52) (xy 133.35 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c920575-0a86-42a4-b610-59f99b372785")
-	)
-	(wire
-		(pts
 			(xy 3.81 68.58) (xy 17.78 68.58)
 		)
 		(stroke
@@ -4884,6 +5124,16 @@
 			(type default)
 		)
 		(uuid "0cfcadee-ac23-4162-86a3-25a1f179d339")
+	)
+	(wire
+		(pts
+			(xy 43.18 -7.62) (xy 43.18 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d7ed953-e574-4059-b657-7b04b3d9eb80")
 	)
 	(wire
 		(pts
@@ -4897,7 +5147,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 2.54) (xy 144.78 15.24)
+			(xy 144.78 -15.24) (xy 144.78 -7.62)
 		)
 		(stroke
 			(width 0)
@@ -4947,6 +5197,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 -7.62) (xy 134.62 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1204b0c9-0f1d-4629-a582-6c833b9d007e")
+	)
+	(wire
+		(pts
 			(xy 73.66 15.24) (xy 73.66 35.56)
 		)
 		(stroke
@@ -4967,6 +5227,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 96.52) (xy 161.29 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13cde923-df82-493d-aac1-20cc8c0348f3")
+	)
+	(wire
+		(pts
 			(xy 119.38 27.94) (xy 129.54 27.94)
 		)
 		(stroke
@@ -4974,6 +5244,16 @@
 			(type default)
 		)
 		(uuid "16257ba4-cd22-4015-88d4-3c6cc7d13748")
+	)
+	(wire
+		(pts
+			(xy 104.14 90.17) (xy 104.14 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "172a0a80-0ffd-487b-b32f-04e5315f0dfd")
 	)
 	(wire
 		(pts
@@ -5017,6 +5297,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 -7.62) (xy 114.3 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1eb063f3-2d3e-4651-9637-14ea2af2b255")
+	)
+	(wire
+		(pts
 			(xy 99.06 48.26) (xy 109.22 48.26)
 		)
 		(stroke
@@ -5037,13 +5327,13 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 2.54) (xy 83.82 15.24)
+			(xy 33.02 -7.62) (xy 33.02 15.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "25142a42-6e27-4c56-86af-22b13542e2a4")
+		(uuid "2502b114-bd43-4bd0-83b8-d29e133c7bf6")
 	)
 	(wire
 		(pts
@@ -5067,13 +5357,23 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 2.54) (xy 73.66 15.24)
+			(xy 154.94 -15.24) (xy 154.94 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2df2990e-fa15-41b7-bc29-47a53f1a48d8")
+		(uuid "2780ece6-2959-43c5-b477-8f6fb726841e")
+	)
+	(wire
+		(pts
+			(xy 124.46 -7.62) (xy 124.46 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cd063fb-f753-4147-8170-0df01af17ee3")
 	)
 	(wire
 		(pts
@@ -5137,16 +5437,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 93.98) (xy 114.3 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "379ff606-e634-49e0-98a9-abdaf7a1b79a")
-	)
-	(wire
-		(pts
 			(xy 73.66 35.56) (xy 73.66 55.88)
 		)
 		(stroke
@@ -5167,13 +5457,23 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 35.56) (xy 134.62 35.56)
+			(xy 93.98 95.25) (xy 154.94 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "39c00533-9b9f-435d-b8f8-0b2e437716d8")
+		(uuid "39958424-7f5f-4539-8232-c996b92d8b73")
+	)
+	(wire
+		(pts
+			(xy 109.22 5.08) (xy 119.38 5.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ba340e8-867e-4941-9694-9d337cdbf3af")
 	)
 	(wire
 		(pts
@@ -5207,17 +5507,37 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 2.54) (xy 63.5 15.24)
+			(xy 161.29 55.88) (xy 161.29 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3c3da94c-9676-4c53-97df-b678de2323ab")
+		(uuid "3dc5b702-af8d-4f03-a9da-bbef67a3ea53")
 	)
 	(wire
 		(pts
-			(xy 124.46 2.54) (xy 124.46 15.24)
+			(xy 161.29 15.24) (xy 161.29 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3edd9922-1d4f-4f2d-a910-b425f6245058")
+	)
+	(wire
+		(pts
+			(xy 161.29 76.2) (xy 161.29 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "401d2cca-31b3-46ed-9834-6b541aaeef0c")
+	)
+	(wire
+		(pts
+			(xy 124.46 -15.24) (xy 124.46 -7.62)
 		)
 		(stroke
 			(width 0)
@@ -5257,6 +5577,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 -7.62) (xy 73.66 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49d95b98-e1a2-451d-860f-c2baf7ac8bcd")
+	)
+	(wire
+		(pts
 			(xy 33.02 55.88) (xy 33.02 76.2)
 		)
 		(stroke
@@ -5264,6 +5594,16 @@
 			(type default)
 		)
 		(uuid "4a0c26a8-2e64-4ccc-8f2a-f7e96eb29ad6")
+	)
+	(wire
+		(pts
+			(xy 161.29 -15.24) (xy 161.29 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b057531-1d26-468c-9730-1a66943997c4")
 	)
 	(wire
 		(pts
@@ -5277,23 +5617,33 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 2.54) (xy 33.02 15.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d65014d-a6d0-480d-88ac-26bf9b8d969b")
-	)
-	(wire
-		(pts
-			(xy 12.7 2.54) (xy 12.7 15.24)
+			(xy 12.7 -15.24) (xy 12.7 15.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4ef863e4-df4d-4966-abe1-d5c5afd89408")
+	)
+	(wire
+		(pts
+			(xy 119.38 5.08) (xy 129.54 5.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fe17925-8bf9-464a-bb4d-bdf1be59435d")
+	)
+	(wire
+		(pts
+			(xy 149.86 27.94) (xy 166.37 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "514eee46-37cd-438f-9c02-def180081871")
 	)
 	(wire
 		(pts
@@ -5357,6 +5707,26 @@
 	)
 	(wire
 		(pts
+			(xy 33.02 -15.24) (xy 33.02 -7.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ee9baa8-7609-4e99-a797-85947c66fa62")
+	)
+	(wire
+		(pts
+			(xy 63.5 -7.62) (xy 63.5 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "602af90a-d9e2-4194-84cc-4de7ca36448d")
+	)
+	(wire
+		(pts
 			(xy 93.98 35.56) (xy 93.98 55.88)
 		)
 		(stroke
@@ -5367,13 +5737,13 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 95.25) (xy 123.19 95.25)
+			(xy 73.66 92.71) (xy 124.46 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6827da41-41d1-447c-9527-e392748be371")
+		(uuid "66bbd3e3-bd6b-4f60-998c-d8da87c3c752")
 	)
 	(wire
 		(pts
@@ -5477,16 +5847,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 93.98) (xy 114.3 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73a4595e-49c4-428b-ad2e-f99630c8c7ef")
-	)
-	(wire
-		(pts
 			(xy 129.54 48.26) (xy 139.7 48.26)
 		)
 		(stroke
@@ -5567,13 +5927,23 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 2.54) (xy 134.62 15.24)
+			(xy 134.62 -15.24) (xy 134.62 -7.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "7a2fc932-1598-4bdd-ae52-1f0731f00b04")
+	)
+	(wire
+		(pts
+			(xy 129.54 5.08) (xy 139.7 5.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7be30892-d4b3-4332-93db-cffb770b849a")
 	)
 	(wire
 		(pts
@@ -5587,7 +5957,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 2.54) (xy 114.3 15.24)
+			(xy 114.3 -15.24) (xy 114.3 -7.62)
 		)
 		(stroke
 			(width 0)
@@ -5627,6 +5997,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 88.9) (xy 166.37 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81074de2-c002-4331-943e-8b2a268bc4f0")
+	)
+	(wire
+		(pts
 			(xy 48.26 27.94) (xy 58.42 27.94)
 		)
 		(stroke
@@ -5644,6 +6024,56 @@
 			(type default)
 		)
 		(uuid "81fe64b5-b5a3-4f7c-953e-1f115a9726da")
+	)
+	(wire
+		(pts
+			(xy 83.82 -15.24) (xy 83.82 -7.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82bb1e71-0df0-4e7f-abc6-65efbf3bb615")
+	)
+	(wire
+		(pts
+			(xy 73.66 -15.24) (xy 73.66 -7.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82ec472e-4ba1-4cac-a9c2-dde0a0c66767")
+	)
+	(wire
+		(pts
+			(xy 63.5 96.52) (xy 63.5 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87411d40-078f-4940-b7b6-67411c512488")
+	)
+	(wire
+		(pts
+			(xy 3.81 5.08) (xy 17.78 5.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88a459c9-7594-4541-a2b1-b71bfd18c45d")
+	)
+	(wire
+		(pts
+			(xy 93.98 96.52) (xy 93.98 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88a9a863-1f87-428d-adea-026db0b760c3")
 	)
 	(wire
 		(pts
@@ -5687,6 +6117,26 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 96.52) (xy 83.82 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8da5a37e-2581-4373-be58-7d9c71a0ee84")
+	)
+	(wire
+		(pts
+			(xy 104.14 -7.62) (xy 104.14 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8dc72e09-a35b-470b-b6c9-1b877f70cc88")
+	)
+	(wire
+		(pts
 			(xy 17.78 109.22) (xy 27.94 109.22)
 		)
 		(stroke
@@ -5714,16 +6164,6 @@
 			(type default)
 		)
 		(uuid "90009911-8102-416f-98bf-b73310f340bf")
-	)
-	(wire
-		(pts
-			(xy 53.34 96.52) (xy 53.34 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "911034a8-5b01-4fb6-8439-469dba497ce0")
 	)
 	(wire
 		(pts
@@ -5757,13 +6197,13 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 96.52) (xy 133.35 96.52)
+			(xy 88.9 109.22) (xy 99.06 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9325c803-ff2f-4bc5-8b70-ef074f685bfb")
+		(uuid "95d2d57f-ac75-4db2-ade5-df48348be64a")
 	)
 	(wire
 		(pts
@@ -5777,6 +6217,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 96.52) (xy 53.34 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9abd3014-6729-4bea-8b99-bc74f08c3690")
+	)
+	(wire
+		(pts
 			(xy 129.54 27.94) (xy 139.7 27.94)
 		)
 		(stroke
@@ -5784,16 +6234,6 @@
 			(type default)
 		)
 		(uuid "9bbb09f0-9856-4a99-afec-0d11caa3236c")
-	)
-	(wire
-		(pts
-			(xy 134.62 76.2) (xy 134.62 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e31a06f-6044-40dd-99a7-25cf02a846a7")
 	)
 	(wire
 		(pts
@@ -5857,6 +6297,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 5.08) (xy 99.06 5.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1a7a164-7a3e-4489-8228-774832a23019")
+	)
+	(wire
+		(pts
 			(xy 120.65 123.19) (xy 120.65 124.46)
 		)
 		(stroke
@@ -5867,13 +6317,13 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 95.25) (xy 123.19 55.88)
+			(xy 139.7 5.08) (xy 149.86 5.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a4122ce1-a5e2-4b68-a8bf-c572ed1b059b")
+		(uuid "a243938b-bfed-4f42-9d54-d3989f768d81")
 	)
 	(wire
 		(pts
@@ -5907,6 +6357,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 -15.24) (xy 63.5 -7.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7274357-5743-42e9-a098-ffb6c33bba1c")
+	)
+	(wire
+		(pts
 			(xy 50.8 161.29) (xy 49.53 161.29)
 		)
 		(stroke
@@ -5927,6 +6387,16 @@
 	)
 	(wire
 		(pts
+			(xy 58.42 5.08) (xy 68.58 5.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8eb1c35-32bd-4298-9090-1af9e2d3e930")
+	)
+	(wire
+		(pts
 			(xy 138.43 121.92) (xy 142.24 121.92)
 		)
 		(stroke
@@ -5944,16 +6414,6 @@
 			(type default)
 		)
 		(uuid "acae75b6-58f7-413c-8893-8153de370b2e")
-	)
-	(wire
-		(pts
-			(xy 53.34 92.71) (xy 104.14 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b0825732-43b4-4985-9bd8-56f36a2aca9c")
 	)
 	(wire
 		(pts
@@ -6017,13 +6477,13 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 96.52) (xy 63.5 93.98)
+			(xy 17.78 5.08) (xy 38.1 5.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b618bb48-0c86-4aa5-b7b4-f06e9b273f44")
+		(uuid "b6c64d31-a170-44a6-b8f2-b1b1ebb88e16")
 	)
 	(wire
 		(pts
@@ -6087,6 +6547,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 91.44) (xy 114.3 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb05c235-644d-4254-ae3b-d529ba1792fd")
+	)
+	(wire
+		(pts
 			(xy 33.02 15.24) (xy 33.02 35.56)
 		)
 		(stroke
@@ -6097,6 +6567,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 48.26) (xy 166.37 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdd999ba-14c0-4337-8954-363121f3a710")
+	)
+	(wire
+		(pts
 			(xy 78.74 88.9) (xy 88.9 88.9)
 		)
 		(stroke
@@ -6104,16 +6584,6 @@
 			(type default)
 		)
 		(uuid "be0d4ccd-4e1d-4485-8c1a-0f0cb3a90ed0")
-	)
-	(wire
-		(pts
-			(xy 124.46 76.2) (xy 134.62 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bea86593-7080-469f-9e18-91d6f2bf7b33")
 	)
 	(wire
 		(pts
@@ -6147,6 +6617,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 90.17) (xy 104.14 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1720404-3c83-4e1d-8dfd-08c3a7dd9564")
+	)
+	(wire
+		(pts
 			(xy 78.74 68.58) (xy 88.9 68.58)
 		)
 		(stroke
@@ -6164,6 +6644,16 @@
 			(type default)
 		)
 		(uuid "c22b8683-c3bb-4275-96f2-c8100df5ac57")
+	)
+	(wire
+		(pts
+			(xy 99.06 5.08) (xy 109.22 5.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c33d3f7b-73c1-49af-8bb7-cc6cdcc25b05")
 	)
 	(wire
 		(pts
@@ -6207,6 +6697,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 68.58) (xy 166.37 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c75ea759-a03c-44c2-9776-74ba2018f79e")
+	)
+	(wire
+		(pts
 			(xy 114.3 35.56) (xy 114.3 55.88)
 		)
 		(stroke
@@ -6227,6 +6727,26 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 93.98) (xy 134.62 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c92787bd-a45b-4e16-b9ce-9369cbc7827e")
+	)
+	(wire
+		(pts
+			(xy 114.3 91.44) (xy 114.3 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9691d07-33c0-4167-80cf-3a9f11538163")
+	)
+	(wire
+		(pts
 			(xy 27.94 68.58) (xy 38.1 68.58)
 		)
 		(stroke
@@ -6234,6 +6754,16 @@
 			(type default)
 		)
 		(uuid "c97891b8-0cf1-4300-a88a-498291b69617")
+	)
+	(wire
+		(pts
+			(xy 68.58 5.08) (xy 78.74 5.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9e68e7f-6640-44d9-b776-0c395e1a7637")
 	)
 	(wire
 		(pts
@@ -6257,16 +6787,6 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 55.88) (xy 124.46 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfa0474f-62a5-4c23-92d0-13dd7304b8af")
-	)
-	(wire
-		(pts
 			(xy 134.62 15.24) (xy 134.62 35.56)
 		)
 		(stroke
@@ -6274,6 +6794,16 @@
 			(type default)
 		)
 		(uuid "d03160f3-9939-4276-b58e-47a2e2ec0448")
+	)
+	(wire
+		(pts
+			(xy 134.62 55.88) (xy 134.62 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0f9db96-8939-405d-b94a-9d0e4166cd5b")
 	)
 	(wire
 		(pts
@@ -6297,6 +6827,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 5.08) (xy 88.9 5.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6638a02-0ca2-4eb7-955f-2f64a826fdda")
+	)
+	(wire
+		(pts
 			(xy 13.97 160.02) (xy 19.05 160.02)
 		)
 		(stroke
@@ -6307,7 +6847,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 2.54) (xy 22.86 15.24)
+			(xy 22.86 -15.24) (xy 22.86 15.24)
 		)
 		(stroke
 			(width 0)
@@ -6367,17 +6907,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 2.54) (xy 104.14 15.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd2d99f2-85a3-4a15-a5df-4941fbb77deb")
-	)
-	(wire
-		(pts
-			(xy 53.34 2.54) (xy 53.34 15.24)
+			(xy 53.34 -15.24) (xy 53.34 -7.62)
 		)
 		(stroke
 			(width 0)
@@ -6387,13 +6917,33 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 2.54) (xy 43.18 15.24)
+			(xy 43.18 -15.24) (xy 43.18 -7.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ddd8251c-21d9-47f7-85d8-4a04c8bd1c6b")
+	)
+	(wire
+		(pts
+			(xy 144.78 -7.62) (xy 144.78 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dddf82f7-31b8-4bf5-a380-9810b1a375dc")
+	)
+	(wire
+		(pts
+			(xy 48.26 5.08) (xy 58.42 5.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dff6b16f-56c0-4713-bc04-a1bfe4eb7319")
 	)
 	(wire
 		(pts
@@ -6417,6 +6967,36 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 -7.62) (xy 53.34 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e451fce9-c05f-409c-a63b-cc90a4dee895")
+	)
+	(wire
+		(pts
+			(xy 124.46 55.88) (xy 124.46 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4e9fdb6-9f52-454e-9677-34bb078237f3")
+	)
+	(wire
+		(pts
+			(xy 83.82 -7.62) (xy 83.82 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e512c48e-6713-4665-ad40-9dd9a27f3bc5")
+	)
+	(wire
+		(pts
 			(xy 237.49 97.79) (xy 237.49 99.06)
 		)
 		(stroke
@@ -6424,6 +7004,16 @@
 			(type default)
 		)
 		(uuid "e5d1aec9-dd57-4e79-b763-68270099afe5")
+	)
+	(wire
+		(pts
+			(xy 104.14 -15.24) (xy 104.14 -7.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6339013-c501-4ecd-a88d-269ab6ed72a7")
 	)
 	(wire
 		(pts
@@ -6457,6 +7047,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 93.98) (xy 134.62 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecc95600-1e8a-43dc-ad82-51be9ba5f716")
+	)
+	(wire
+		(pts
 			(xy 104.14 15.24) (xy 104.14 35.56)
 		)
 		(stroke
@@ -6467,7 +7067,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 2.54) (xy 93.98 15.24)
+			(xy 93.98 -15.24) (xy 93.98 -7.62)
 		)
 		(stroke
 			(width 0)
@@ -6537,13 +7137,23 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 96.52) (xy 73.66 95.25)
+			(xy 124.46 76.2) (xy 124.46 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f967819e-23f0-4f9a-a674-ef81b1df0560")
+		(uuid "f8f9e6c3-f360-4a15-b787-a188c0c9ec5b")
+	)
+	(wire
+		(pts
+			(xy 161.29 35.56) (xy 161.29 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9152da9-289c-4db4-9fc8-0ec41b4a2c8b")
 	)
 	(wire
 		(pts
@@ -6574,6 +7184,30 @@
 			(type default)
 		)
 		(uuid "ff3d11e3-d7e6-45dd-b306-4b667a186ad8")
+	)
+	(global_label "RowFn"
+		(shape input)
+		(at 3.81 5.08 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0474851b-274c-4124-9e9d-90b3b199fa47")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at -5.1623 5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(global_label "+1.8V"
 		(shape input)
@@ -6625,7 +7259,7 @@
 	)
 	(global_label "Column12"
 		(shape input)
-		(at 134.62 2.54 90)
+		(at 134.62 -15.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6635,7 +7269,7 @@
 		)
 		(uuid "1607db43-d13d-47cd-8b0b-1ac76b12cdd3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 134.62 -9.9397 90)
+			(at 134.62 -27.7197 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6771,7 +7405,7 @@
 	)
 	(global_label "Column7"
 		(shape input)
-		(at 83.82 2.54 90)
+		(at 83.82 -15.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6781,7 +7415,7 @@
 		)
 		(uuid "3012df9c-fd36-4612-9d93-94d5d18f88e1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.82 -8.7302 90)
+			(at 83.82 -26.5102 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6797,7 +7431,7 @@
 	)
 	(global_label "Column3"
 		(shape input)
-		(at 43.18 2.54 90)
+		(at 43.18 -15.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6807,7 +7441,7 @@
 		)
 		(uuid "3e483b4e-27e3-4274-a491-31941ab31f05")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.18 -8.7302 90)
+			(at 43.18 -26.5102 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6993,7 +7627,7 @@
 	)
 	(global_label "Column13"
 		(shape input)
-		(at 144.78 2.54 90)
+		(at 144.78 -15.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7003,7 +7637,7 @@
 		)
 		(uuid "5b3dcdab-704d-4056-aa5c-f9720754968f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 144.78 -9.9397 90)
+			(at 144.78 -27.7197 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7019,7 +7653,7 @@
 	)
 	(global_label "Column4"
 		(shape input)
-		(at 53.34 2.54 90)
+		(at 53.34 -15.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7029,7 +7663,7 @@
 		)
 		(uuid "600d0bec-87d6-4575-bdbe-ed265e8eb96a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 53.34 -8.7302 90)
+			(at 53.34 -26.5102 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7045,7 +7679,7 @@
 	)
 	(global_label "Column5"
 		(shape input)
-		(at 63.5 2.54 90)
+		(at 63.5 -15.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7055,7 +7689,7 @@
 		)
 		(uuid "6d7a65cf-b8d7-493a-be5e-c4ddd3169d9e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 63.5 -8.7302 90)
+			(at 63.5 -26.5102 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7095,7 +7729,7 @@
 	)
 	(global_label "Column11"
 		(shape input)
-		(at 124.46 2.54 90)
+		(at 124.46 -15.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7105,7 +7739,7 @@
 		)
 		(uuid "77964b17-888b-42fd-a11d-ac83f93379a3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 124.46 -9.9397 90)
+			(at 124.46 -27.7197 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7121,7 +7755,7 @@
 	)
 	(global_label "Column2"
 		(shape input)
-		(at 33.02 2.54 90)
+		(at 33.02 -15.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7131,7 +7765,7 @@
 		)
 		(uuid "79445b0d-8ce6-4362-9d92-b8d467e5fd95")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 33.02 -8.7302 90)
+			(at 33.02 -26.5102 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7197,7 +7831,7 @@
 	)
 	(global_label "Column8"
 		(shape input)
-		(at 93.98 2.54 90)
+		(at 93.98 -15.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7207,7 +7841,7 @@
 		)
 		(uuid "811938ed-30af-4b8c-a91c-04cebdc856b5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 93.98 -8.7302 90)
+			(at 93.98 -26.5102 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7247,7 +7881,7 @@
 	)
 	(global_label "Column1"
 		(shape input)
-		(at 22.86 2.54 90)
+		(at 22.86 -15.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7257,7 +7891,7 @@
 		)
 		(uuid "8c6744af-1072-48f7-a997-b7db58d80aa9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 22.86 -8.7302 90)
+			(at 22.86 -26.5102 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7367,9 +8001,33 @@
 			)
 		)
 	)
+	(global_label "ColumnDown"
+		(shape input)
+		(at 121.92 184.15 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a5450d3a-4281-4c65-96bf-b6af63ecb63b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.92 199.1092 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "Column9"
 		(shape input)
-		(at 104.14 2.54 90)
+		(at 104.14 -15.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7379,7 +8037,7 @@
 		)
 		(uuid "a905a036-64d3-490a-947f-5e1f87b878ee")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 104.14 -8.7302 90)
+			(at 104.14 -26.5102 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7395,7 +8053,7 @@
 	)
 	(global_label "Column6"
 		(shape input)
-		(at 73.66 2.54 90)
+		(at 73.66 -15.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7405,7 +8063,7 @@
 		)
 		(uuid "acfb306f-60b4-4bd5-a7f0-20abe3f58592")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.66 -8.7302 90)
+			(at 73.66 -26.5102 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7491,6 +8149,54 @@
 			)
 		)
 	)
+	(global_label "ColumnDown"
+		(shape input)
+		(at 154.94 -15.24 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bd1b88b5-02c1-4e71-bc27-c3c770a6fb33")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.94 -30.1992 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "ColumnRight"
+		(shape input)
+		(at 124.46 184.15 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bf65b10a-08c9-4059-aa93-d2514a788f4d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.46 199.1092 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "+1.8V"
 		(shape input)
 		(at 55.88 121.92 0)
@@ -7504,6 +8210,30 @@
 		(uuid "cbd9f455-040c-495b-95f3-768f9054d08b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 64.55 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "RowFn"
+		(shape input)
+		(at 71.12 148.59 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cddeb267-9a3c-4eb5-b1d4-e14972b6e8ff")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 71.12 139.6177 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7563,6 +8293,30 @@
 			)
 		)
 	)
+	(global_label "ColumnRight"
+		(shape input)
+		(at 161.29 -15.24 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "de48ebef-8b00-4ce7-ab65-3d025b239854")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 161.29 -30.1992 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "Row0"
 		(shape input)
 		(at 58.42 148.59 90)
@@ -7615,7 +8369,7 @@
 	)
 	(global_label "Column10"
 		(shape input)
-		(at 114.3 2.54 90)
+		(at 114.3 -15.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7625,7 +8379,7 @@
 		)
 		(uuid "e3880a05-4fb2-418a-8050-b3729b88ce93")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 114.3 -9.9397 90)
+			(at 114.3 -27.7197 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7763,7 +8517,7 @@
 	)
 	(global_label "Column0"
 		(shape input)
-		(at 12.7 2.54 90)
+		(at 12.7 -15.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7773,7 +8527,7 @@
 		)
 		(uuid "f686818d-9efd-4044-ad75-fb10a926a2b4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 12.7 -8.7302 90)
+			(at 12.7 -26.5102 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7869,7 +8623,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.25u"
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 55.88 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8174,6 +8928,110 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 119.38 1.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "042837e3-4d78-499c-938d-ce0e4347e670")
+		(property "Reference" "D71"
+			(at 121.92 -0.0001 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 121.92 2.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 119.38 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 119.38 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 119.38 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 119.38 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8069f928-c520-4cd7-a7a1-ba4682e47716")
+		)
+		(pin "1"
+			(uuid "62010b2a-6979-41d0-a1a4-4cd95422e0b9")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D71")
 					(unit 1)
 				)
 			)
@@ -9291,7 +10149,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 168.91 30.48 0)
+		(at 199.39 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9302,7 +10160,7 @@
 		(fields_autoplaced yes)
 		(uuid "1659458a-0694-483c-ae4b-5e476da4b1d3")
 		(property "Reference" "S2"
-			(at 175.26 29.0829 0)
+			(at 205.74 32.8929 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9313,7 +10171,7 @@
 			)
 		)
 		(property "Value" "Shift"
-			(at 175.26 31.6229 0)
+			(at 205.74 35.4329 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9324,7 +10182,7 @@
 			)
 		)
 		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_2.25u"
-			(at 168.91 30.48 0)
+			(at 199.39 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9335,7 +10193,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 30.48 0)
+			(at 199.39 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9346,7 +10204,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 168.91 30.48 0)
+			(at 199.39 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9464,6 +10322,86 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "D47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 163.83 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1a48484e-babf-4259-aecf-7bb08dc9794b")
+		(property "Reference" "MX79"
+			(at 163.83 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 163.83 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.5u"
+			(at 163.83 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 163.83 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bbe5983e-1b05-4eb8-b328-51c5a42cebc1")
+		)
+		(pin "1"
+			(uuid "563fc8f4-568e-47e6-a843-ba5528aff7c4")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX79")
 					(unit 1)
 				)
 			)
@@ -10029,7 +10967,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.25u"
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 86.36 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -10158,6 +11096,86 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 116.84 -5.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "249b6f8d-6b52-4346-8903-8037e222c02d")
+		(property "Reference" "MX71"
+			(at 116.84 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 116.84 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 116.84 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 116.84 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a355a340-1934-449e-a6c4-7f6c6808ac41")
+		)
+		(pin "2"
+			(uuid "718123bb-f9b0-41bf-9365-9726b372cd1e")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX71")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 48.26 44.45 90)
 		(unit 1)
@@ -10256,6 +11274,86 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "D18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 163.83 17.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "277b57e0-065e-4645-9518-d87ad0372cc8")
+		(property "Reference" "MX78"
+			(at 163.83 10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 163.83 12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.5u"
+			(at 163.83 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 163.83 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7451fa5b-c3fd-4cbd-b3ac-8f96f31fc977")
+		)
+		(pin "1"
+			(uuid "281f2af5-c238-41b0-9529-9bad2091f45d")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX78")
 					(unit 1)
 				)
 			)
@@ -10440,6 +11538,110 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "D48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 166.37 64.77 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "29164631-05fc-40fc-8a4c-bfcc38de01e2")
+		(property "Reference" "D80"
+			(at 168.91 63.4999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 168.91 66.0399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 166.37 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 166.37 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 166.37 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 166.37 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "cd889187-06b4-442b-a785-7b5346e213af")
+		)
+		(pin "1"
+			(uuid "14f51880-25b7-474f-b7be-c572b521e49a")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D80")
 					(unit 1)
 				)
 			)
@@ -10704,6 +11906,110 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "MX25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 17.78 1.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2c6ac101-c0a0-4724-934b-df466bc04d2f")
+		(property "Reference" "D62"
+			(at 20.32 -0.0001 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 20.32 2.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 17.78 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 17.78 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 17.78 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 17.78 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c1ef231b-00ed-4a65-8cae-5aa01e3c25eb")
+		)
+		(pin "1"
+			(uuid "77a887b6-5a8e-4805-9adc-55abb67da900")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D62")
 					(unit 1)
 				)
 			)
@@ -11344,7 +12650,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.25u"
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 76.2 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -11387,6 +12693,110 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "MX60")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 166.37 85.09 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "39492485-c171-42e9-9a53-3df435d07437")
+		(property "Reference" "D81"
+			(at 168.91 83.8199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 168.91 86.3599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 166.37 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 166.37 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 166.37 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 166.37 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fa592e39-4682-45f0-8651-76e50ed6cb34")
+		)
+		(pin "1"
+			(uuid "6b32eec9-cb73-402c-b781-60febccd7eed")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D81")
 					(unit 1)
 				)
 			)
@@ -11755,6 +13165,86 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 147.32 -5.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3d9c9bc0-18b5-4425-bda9-01baeb0749ec")
+		(property "Reference" "MX74"
+			(at 147.32 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 147.32 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 147.32 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 147.32 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "349a1905-5d91-49b4-8859-754caf134b25")
+		)
+		(pin "2"
+			(uuid "892f8217-ddda-449a-88ae-148f57679ecd")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX74")
 					(unit 1)
 				)
 			)
@@ -12208,7 +13698,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 168.91 24.13 0)
+		(at 199.39 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12219,7 +13709,7 @@
 		(fields_autoplaced yes)
 		(uuid "43ccbc69-8f8a-43f2-96cb-5b687ae08ccb")
 		(property "Reference" "S1"
-			(at 175.26 22.7329 0)
+			(at 205.74 26.5429 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12230,7 +13720,7 @@
 			)
 		)
 		(property "Value" "Space"
-			(at 175.26 25.2729 0)
+			(at 205.74 29.0829 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12241,7 +13731,7 @@
 			)
 		)
 		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_6.25u"
-			(at 168.91 24.13 0)
+			(at 199.39 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12252,7 +13742,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 24.13 0)
+			(at 199.39 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12263,7 +13753,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 168.91 24.13 0)
+			(at 199.39 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12381,6 +13871,86 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "D49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 15.24 -5.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "489d5ef3-7e73-407c-b487-c4eac6b1d07b")
+		(property "Reference" "MX62"
+			(at 15.24 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 15.24 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 15.24 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 15.24 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 15.24 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39f23f86-a38e-41a5-a984-7639ca018233")
+		)
+		(pin "2"
+			(uuid "3ecb2967-ae3c-4003-875d-6524f1039861")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX62")
 					(unit 1)
 				)
 			)
@@ -12542,6 +14112,86 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "MX5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 137.16 -5.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4be73478-3264-4249-a479-ca04040f203c")
+		(property "Reference" "MX73"
+			(at 137.16 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 137.16 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 137.16 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 137.16 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4442e1c8-f60a-442d-92af-2a22545bce3f")
+		)
+		(pin "2"
+			(uuid "653864ad-1cfa-4589-ba2a-fc3d9e59ba07")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX73")
 					(unit 1)
 				)
 			)
@@ -13229,6 +14879,86 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 66.04 -5.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5624695c-9aff-4ff1-b228-f92c084617cf")
+		(property "Reference" "MX66"
+			(at 66.04 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 66.04 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 66.04 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 66.04 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "293cf5bf-44ac-48de-9283-588e814f0a25")
+		)
+		(pin "1"
+			(uuid "79f6c3de-08a6-4125-84c9-3b56623b048b")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX66")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 241.3 85.09 90)
 		(unit 1)
@@ -13302,6 +15032,110 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 78.74 1.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5697ea4e-2da0-44c2-98ef-df69366c9966")
+		(property "Reference" "D67"
+			(at 81.28 -0.0001 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 81.28 2.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 78.74 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 78.74 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 78.74 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 78.74 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "73e49339-6b01-41c0-838e-47130785bafc")
+		)
+		(pin "1"
+			(uuid "7b78083d-ea08-4d81-b443-9e646b0c0b05")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D67")
 					(unit 1)
 				)
 			)
@@ -13490,6 +15324,86 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 96.52 -5.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "58a68977-dfaf-4cd6-8eb8-167f860d8d00")
+		(property "Reference" "MX69"
+			(at 96.52 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 96.52 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 96.52 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 96.52 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2a68ed6d-7b9d-4197-aaea-8e116c230e13")
+		)
+		(pin "1"
+			(uuid "c101c8ae-93cd-464c-b6d6-fbd12da00f0c")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
 		(at 127 58.42 0)
 		(unit 1)
 		(body_style 1)
@@ -13643,6 +15557,86 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "MX2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 55.88 -5.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5dd94865-6e58-4296-8783-acabb57987d2")
+		(property "Reference" "MX65"
+			(at 55.88 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 55.88 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 55.88 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 55.88 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cfd04314-62d5-466b-850c-0f58bbbdfc4e")
+		)
+		(pin "2"
+			(uuid "2ff8eb3f-96a2-4bf5-96cf-aa6dced9b96b")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX65")
 					(unit 1)
 				)
 			)
@@ -13827,6 +15821,110 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "MX24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 68.58 1.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "62d5f138-269a-47fd-aeec-40d5faf48551")
+		(property "Reference" "D66"
+			(at 71.12 -0.0001 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 71.12 2.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 68.58 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 68.58 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 68.58 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 68.58 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "faa5a8b3-20f5-4b97-b497-1b3e360bfd50")
+		)
+		(pin "1"
+			(uuid "818ac8d6-05cc-4f13-8130-e9bfcb6a0793")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D66")
 					(unit 1)
 				)
 			)
@@ -14205,7 +16303,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.25u"
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 66.04 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -14599,7 +16697,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 168.91 49.53 0)
+		(at 199.39 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14610,7 +16708,7 @@
 		(fields_autoplaced yes)
 		(uuid "79609939-4955-49a5-8091-df1d6e697376")
 		(property "Reference" "S5"
-			(at 175.26 48.1329 0)
+			(at 205.74 51.9429 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14621,7 +16719,7 @@
 			)
 		)
 		(property "Value" "Backspace"
-			(at 175.26 50.6729 0)
+			(at 205.74 54.4829 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14632,7 +16730,7 @@
 			)
 		)
 		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_2u"
-			(at 168.91 49.53 0)
+			(at 199.39 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14643,7 +16741,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 49.53 0)
+			(at 199.39 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14654,7 +16752,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 168.91 49.53 0)
+			(at 199.39 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14668,6 +16766,86 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "S5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 127 -5.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "79e1017c-69b4-4ced-9a7b-901212079dd9")
+		(property "Reference" "MX72"
+			(at 127 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 127 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 127 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 127 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e4b92a84-da4b-43c1-b3e0-8dc1bb5c2bcd")
+		)
+		(pin "1"
+			(uuid "ce4d1353-a3cf-4f33-b57a-aea6351bd0ff")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX72")
 					(unit 1)
 				)
 			)
@@ -14962,6 +17140,86 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 86.36 -5.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7d8f2432-f07f-47c9-96f9-abc695b86410")
+		(property "Reference" "MX68"
+			(at 86.36 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 86.36 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 86.36 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 86.36 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83a2c564-282f-487c-a451-759c908aebd3")
+		)
+		(pin "2"
+			(uuid "dc79eb96-ee1a-4fd3-b342-f85b78e21151")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX68")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 88.9 64.77 90)
 		(unit 1)
@@ -15164,6 +17422,110 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "D27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 166.37 24.13 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "81edd4e4-005d-47e3-bbed-f7897bfff620")
+		(property "Reference" "D78"
+			(at 168.91 22.8599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 168.91 25.3999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 166.37 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 166.37 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 166.37 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 166.37 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "10974ff6-2c7e-410a-9a7b-150b1aff6d53")
+		)
+		(pin "1"
+			(uuid "a0aa84f8-c80f-41ae-b1ad-7fdfe8eaaa6d")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D78")
 					(unit 1)
 				)
 			)
@@ -16047,6 +18409,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D")
+		(at 139.7 1.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8d0d8cf2-e8c3-449c-99a2-e363c7a9e3a6")
+		(property "Reference" "D73"
+			(at 142.24 -0.0001 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 142.24 2.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 139.7 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 139.7 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 139.7 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 139.7 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "59978c9f-1c4c-4def-8065-168de5e0a98a")
+		)
+		(pin "1"
+			(uuid "f06c25c2-7005-4e63-aafb-29e3caf10ea9")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D73")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
 		(at 127 17.78 0)
 		(unit 1)
@@ -16121,6 +18587,110 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "MX12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 129.54 1.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "90d7aa10-653c-4e4c-9c04-8422dd477132")
+		(property "Reference" "D72"
+			(at 132.08 -0.0001 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 132.08 2.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 129.54 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 129.54 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 129.54 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 129.54 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1ff23947-53d3-4f82-8a0b-52d6bb08df4c")
+		)
+		(pin "1"
+			(uuid "acaff0d8-743b-4ef5-9495-f2e3d3a28869")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D72")
 					(unit 1)
 				)
 			)
@@ -16519,6 +19089,110 @@
 	)
 	(symbol
 		(lib_id "Device:D")
+		(at 48.26 1.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "92e1d66f-1b8f-4263-9f41-964b27eb5afa")
+		(property "Reference" "D64"
+			(at 50.8 -0.0001 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 50.8 2.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 48.26 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 48.26 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 48.26 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 48.26 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4ba9e239-4f66-4b7a-813f-2122a2ec8b8f")
+		)
+		(pin "1"
+			(uuid "bf70e2d7-1bcf-4f06-a9b9-e0cba0b8c5c1")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
 		(at 27.94 64.77 90)
 		(unit 1)
 		(body_style 1)
@@ -16616,6 +19290,110 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "D30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 166.37 44.45 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "966b816c-2a0a-443d-8d53-e6b1a99a27ec")
+		(property "Reference" "D79"
+			(at 168.91 43.1799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 168.91 45.7199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 166.37 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 166.37 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 166.37 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 166.37 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "89f71754-9d1f-4562-b00b-40e0e3e2c1ac")
+		)
+		(pin "1"
+			(uuid "bfaaf01e-52e2-4df4-8392-1953ad13cbf5")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D79")
 					(unit 1)
 				)
 			)
@@ -17208,6 +19986,190 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "MX18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 99.06 1.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9fcf94e4-11b8-499b-bbad-219ee4bebcd4")
+		(property "Reference" "D69"
+			(at 101.6 -0.0001 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 101.6 2.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 99.06 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 99.06 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 99.06 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 99.06 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0563ca16-0bf8-4540-8283-c7ba0dd37173")
+		)
+		(pin "1"
+			(uuid "be615fec-4cb4-45f5-9b2b-5274192e5b28")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 35.56 -5.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a08fd567-1bf5-4a4c-8da1-9af949fe93dc")
+		(property "Reference" "MX63"
+			(at 35.56 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 35.56 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 35.56 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 35.56 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f0770363-5e01-493b-9aac-b2c1332fa7ec")
+		)
+		(pin "1"
+			(uuid "e8c22f25-14f0-47f1-a77f-9bf3c99f0f5e")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX63")
 					(unit 1)
 				)
 			)
@@ -17826,6 +20788,110 @@
 	)
 	(symbol
 		(lib_id "Device:D")
+		(at 58.42 1.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a695d732-931a-4072-97b6-3c8e752a86a6")
+		(property "Reference" "D65"
+			(at 60.96 -0.0001 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 60.96 2.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 58.42 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 58.42 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 58.42 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 58.42 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2ad3ff56-1858-4893-89a2-3ae0f7890098")
+		)
+		(pin "1"
+			(uuid "f4c02be4-8304-4ea0-a91b-afe5da7261be")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
 		(at 38.1 85.09 90)
 		(unit 1)
 		(body_style 1)
@@ -18194,6 +21260,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D")
+		(at 139.7 85.09 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aa294665-e3e9-4768-a83a-bf9b6d395848")
+		(property "Reference" "D75"
+			(at 142.24 83.8199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 142.24 86.3599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 139.7 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 139.7 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 139.7 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 139.7 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9b703596-7ad3-4eaa-a78b-c5a94b1799bf")
+		)
+		(pin "1"
+			(uuid "2fde8d82-11cc-4cac-9640-16f055da9c38")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D75")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
 		(at 25.4 99.06 0)
 		(unit 1)
@@ -18451,6 +21621,110 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "D23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 99.06 105.41 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "affdc9cd-3b02-4df9-a52d-70be0b7540a9")
+		(property "Reference" "D76"
+			(at 101.6 104.1399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 101.6 106.6799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 99.06 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 99.06 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 99.06 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 99.06 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7d3cc6ca-e68e-4364-9614-aec0c20be334")
+		)
+		(pin "1"
+			(uuid "a5744bdb-3d7a-4e69-be21-3ed518e81947")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D76")
 					(unit 1)
 				)
 			)
@@ -18980,6 +22254,110 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "D13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 109.22 105.41 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "baee4594-fae7-4a79-a945-057f48450635")
+		(property "Reference" "D77"
+			(at 111.76 104.1399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 111.76 106.6799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 109.22 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 109.22 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 109.22 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 109.22 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2f9d0fbb-63ec-4868-b7a2-47af216c47b8")
+		)
+		(pin "1"
+			(uuid "f3694083-10b0-4c53-8607-a51ec84c7de1")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D77")
 					(unit 1)
 				)
 			)
@@ -21197,6 +24575,86 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 106.68 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cead4fee-1d66-46e1-987d-fc781faf105a")
+		(property "Reference" "MX77"
+			(at 106.68 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 106.68 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 106.68 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 106.68 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "021fe6d7-6635-48ad-afaf-2ee1d1d86537")
+		)
+		(pin "2"
+			(uuid "fe3c29ca-3903-419a-be8d-bbdd0b922ef1")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX77")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 39.37 152.4 180)
 		(unit 1)
@@ -21643,8 +25101,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 168.91 36.83 0)
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 45.72 -5.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21653,31 +25111,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d56aa30c-3315-4960-b23a-b85a4c36be90")
-		(property "Reference" "S3"
-			(at 175.26 35.4329 0)
+		(uuid "d559fbef-6f3d-4986-9384-84f00d9fea85")
+		(property "Reference" "MX64"
+			(at 45.72 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Shift"
-			(at 175.26 37.9729 0)
+		(property "Value" "MX_SW_HS"
+			(at 45.72 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_2.75u"
-			(at 168.91 36.83 0)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 45.72 -5.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21688,7 +25144,249 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 36.83 0)
+			(at 45.72 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 45.72 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0ca79338-1c36-4bf5-b50a-4742b18d83ca")
+		)
+		(pin "2"
+			(uuid "4459793c-92d5-4ba4-aef7-d6bcf550f7b1")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 76.2 -5.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d5610ac3-21e9-473b-b28b-061ed7c3d56f")
+		(property "Reference" "MX67"
+			(at 76.2 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 76.2 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 76.2 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 76.2 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b10431b4-1638-4fd7-88e1-c412ece5d7ec")
+		)
+		(pin "2"
+			(uuid "f28fda9d-1591-4d5d-822d-f834bbb90745")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX67")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 96.52 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d568871c-0df2-421a-bcd5-a086f4d01a78")
+		(property "Reference" "MX76"
+			(at 96.52 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 96.52 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 96.52 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 96.52 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "193fcb5d-55ea-4306-afae-5ee5ca80b4d2")
+		)
+		(pin "2"
+			(uuid "681ce0e1-aaed-4b48-aacb-92b51ab6fc88")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX76")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_stab")
+		(at 199.39 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d56aa30c-3315-4960-b23a-b85a4c36be90")
+		(property "Reference" "S3"
+			(at 205.74 39.2429 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Shift"
+			(at 205.74 41.7829 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_2.75u"
+			(at 199.39 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 199.39 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21699,7 +25397,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 168.91 36.83 0)
+			(at 199.39 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21922,7 +25620,7 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-mx:MX_stab")
-		(at 168.91 43.18 0)
+		(at 199.39 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21933,7 +25631,7 @@
 		(fields_autoplaced yes)
 		(uuid "da507fba-e206-41c1-9ed1-3e3da85e28cf")
 		(property "Reference" "S4"
-			(at 175.26 41.7829 0)
+			(at 205.74 45.5929 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21944,7 +25642,7 @@
 			)
 		)
 		(property "Value" "Enter"
-			(at 175.26 44.3229 0)
+			(at 205.74 48.1329 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21955,7 +25653,7 @@
 			)
 		)
 		(property "Footprint" "PCM_marbastlib-mx:STAB_MX_P_2.25u"
-			(at 168.91 43.18 0)
+			(at 199.39 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21966,7 +25664,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 43.18 0)
+			(at 199.39 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21977,7 +25675,7 @@
 			)
 		)
 		(property "Description" "Cherry MX-style stabilizer"
-			(at 168.91 43.18 0)
+			(at 199.39 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21991,6 +25689,110 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "S4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 88.9 1.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "db17696b-a48a-4486-853d-3e7d7d3164f4")
+		(property "Reference" "D68"
+			(at 91.44 -0.0001 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 91.44 2.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 88.9 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 88.9 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 88.9 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 88.9 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bb27d200-261c-4f39-9a76-367d351a9015")
+		)
+		(pin "1"
+			(uuid "bc8c658f-4da1-4b9e-bb8c-184d23a1e7d2")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D68")
 					(unit 1)
 				)
 			)
@@ -22152,6 +25954,86 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 137.16 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e26347c6-fd80-4542-9e24-b60f4cc58166")
+		(property "Reference" "MX75"
+			(at 137.16 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 137.16 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 137.16 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 137.16 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "18962bb7-3a20-4922-844b-76310d6cc19f")
+		)
+		(pin "2"
+			(uuid "148a1eb2-8263-4004-b131-db58bf5cb0c0")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX75")
 					(unit 1)
 				)
 			)
@@ -22498,6 +26380,110 @@
 	)
 	(symbol
 		(lib_id "Device:D")
+		(at 109.22 1.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e66d91ab-4a5f-4b4e-bdb8-16c56f1fea1f")
+		(property "Reference" "D70"
+			(at 111.76 -0.0001 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 111.76 2.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 109.22 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 109.22 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 109.22 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 109.22 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "49f260bb-2586-413a-bc42-b3e36a587f41")
+		)
+		(pin "1"
+			(uuid "3a83d2fe-718b-4a86-88ff-7f6db7d80b89")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D70")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
 		(at 99.06 85.09 90)
 		(unit 1)
 		(body_style 1)
@@ -22705,6 +26691,86 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 163.83 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f375c7cc-ec5c-4c91-ac08-b6926c364df1")
+		(property "Reference" "MX81"
+			(at 163.83 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 163.83 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.5u"
+			(at 163.83 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 163.83 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c21e9ba9-27fb-43f9-b262-649571895b3a")
+		)
+		(pin "1"
+			(uuid "941f6504-1081-48ba-829a-9ddd5da00772")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX81")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 48.26 64.77 90)
 		(unit 1)
@@ -22803,6 +26869,190 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "D32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 163.83 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f6c1714d-34fb-4650-b964-2fbaf9fdc950")
+		(property "Reference" "MX80"
+			(at 163.83 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 163.83 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.5u"
+			(at 163.83 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 163.83 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c2cae099-653e-4da4-bbe4-b68d44bae1bc")
+		)
+		(pin "1"
+			(uuid "75cde6d1-fdc7-4580-9221-f9586ac60c7e")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX80")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 149.86 1.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f86b101d-1e14-47e2-b4f5-d4d95b8addb2")
+		(property "Reference" "D74"
+			(at 152.4 -0.0001 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 152.4 2.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 149.86 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 149.86 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 149.86 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 149.86 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fdb49e70-b007-4ff0-9c07-d59fbfe06d9e")
+		)
+		(pin "1"
+			(uuid "ea564840-5f2c-4bb3-b861-631b5998b253")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D74")
 					(unit 1)
 				)
 			)
@@ -23169,6 +27419,190 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "MX46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 106.68 -5.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fcbe5bc3-ef47-463c-9b3e-9e9ff53bfb7f")
+		(property "Reference" "MX70"
+			(at 106.68 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 106.68 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 106.68 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 106.68 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "19b4bf04-6045-48c9-a316-3aed8d0784c0")
+		)
+		(pin "2"
+			(uuid "79860aa4-9b7f-4933-9119-a1b8a8e34e52")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "MX70")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 38.1 1.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fd556148-355a-43af-9f0a-a78dd1062772")
+		(property "Reference" "D63"
+			(at 40.64 -0.0001 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 40.64 2.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 38.1 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 38.1 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 38.1 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 38.1 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7a2cc6d6-2bda-4d71-91d2-2371209855a4")
+		)
+		(pin "1"
+			(uuid "f0d3f446-b1cc-4dec-bb0a-6f75e83b62ba")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D63")
 					(unit 1)
 				)
 			)
