@@ -50,7 +50,7 @@
 		)
 		(capping no)
 		(filling no)
-		(grid_origin -381 -47.625)
+		(grid_origin -371.7925 -38.1)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -393,7 +393,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "02899740-15cb-4dca-b99f-6dce09807e27")
-		(at -335.460176 167.2375)
+		(at -295.5925 -9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX5"
 			(at -4.25 -1.75 0)
@@ -1757,12 +1757,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "05b8b3f2-810c-41a0-81df-8824d5a536ad")
-		(at -301.160176 227.4375)
+		(at -133.6675 9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX27"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "154cfa09-8b3b-433e-b8df-2762b9f45e90")
+			(uuid "503d2fa7-bf23-4b94-9ec8-ffa7dac5a68b")
 			(effects
 				(font
 					(size 1 1)
@@ -1773,7 +1773,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "e3d756cb-aa90-4b82-96c1-94bc2e52c0a4")
+			(uuid "f725bb51-ae80-4397-bab3-ee87c45e7ca1")
 			(effects
 				(font
 					(size 1 1)
@@ -1785,7 +1785,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "91bf28c3-15f8-4b7b-a6d8-ae6b35c38e7e")
+			(uuid "e2712b29-d21f-416a-b53a-0f2e7fc65144")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1797,7 +1797,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "74efc95b-558f-4f02-a557-815f388f7142")
+			(uuid "ee5b6a76-f331-466b-91aa-8258032e3e9f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4769,7 +4769,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "10eb1a0d-dc92-43a5-9659-d93b208a1584")
-		(at -266.860176 167.2375)
+		(at -116.99875 28.575)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX41"
 			(at -4.25 -1.75 0)
@@ -5673,12 +5673,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "15a3e548-0ec1-47f6-89c0-4dc6ef7dd4c5")
-		(at -232.560176 137.1375)
+		(at -250.34875 66.675)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX57"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "b569b2d3-846c-4b0d-835b-266f1bd73c4f")
+			(uuid "6c07f409-6ea7-41ef-aa7d-1b6d339486f4")
 			(effects
 				(font
 					(size 1 1)
@@ -5689,7 +5689,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "5df3edb6-377b-4f1a-befc-13633818ed35")
+			(uuid "c2a0f3e6-5255-4fba-a5aa-a68ca6f752fb")
 			(effects
 				(font
 					(size 1 1)
@@ -5701,7 +5701,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8c79f7f8-fc10-4065-a4b8-39f1d629d487")
+			(uuid "33180f06-15de-468d-abd4-50c122724bf7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5713,7 +5713,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "be74cce8-677e-4a1f-9009-f4a7b5654b5c")
+			(uuid "96455653-ffc7-4be2-89f6-6f38b1be12e0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6735,7 +6735,7 @@
 	(footprint "PCM_marbastlib-mx:STAB_MX_P_2u"
 		(layer "F.Cu")
 		(uuid "1cb09b2e-34a8-4191-bbc5-f77540f64239")
-		(at 92.86875 104.6028)
+		(at -114.65 -9.55)
 		(descr "Footprint for Cherry Clip/Screw in type stabilizers, 2u")
 		(property "Reference" "S5"
 			(at 0 0 0)
@@ -7132,12 +7132,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "1f12df8c-a335-4825-8375-3d4d405cb74a")
-		(at -284.010176 212.3875)
+		(at -243.205 28.575)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX35"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "6a0b1767-658d-4275-9367-2fac902db8cd")
+			(uuid "a2b210e9-6033-437a-a139-a07baabadcc7")
 			(effects
 				(font
 					(size 1 1)
@@ -7148,7 +7148,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "dbf3a8c3-1ce4-46da-83b3-e4928b521367")
+			(uuid "5e528530-3cd9-46f3-aaad-8c174de9bfd6")
 			(effects
 				(font
 					(size 1 1)
@@ -7160,7 +7160,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9c6a047e-04c8-469a-b961-9203fb0dd557")
+			(uuid "9af32d1f-4ad8-4442-ba28-a309a3ad7c5c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7172,7 +7172,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "591169f0-3a57-4d49-9ae8-f2b16b05cb45")
+			(uuid "00c6cc10-5c6a-4327-a2ae-f7fa1d8d6689")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7734,12 +7734,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "205a1f1e-a845-4473-a7b3-87050dcc7a5c")
-		(at -301.160176 197.3375)
+		(at -171.7675 9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX25"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "84996297-fe86-4f5c-94c5-9f7ac279627e")
+			(uuid "02788bc1-3001-4863-9853-7ed603300684")
 			(effects
 				(font
 					(size 1 1)
@@ -7750,7 +7750,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "f3f8b0cb-ed18-47ec-882f-b4078dc511b7")
+			(uuid "a4d75417-5500-4200-b031-e66c1e933c6c")
 			(effects
 				(font
 					(size 1 1)
@@ -7762,7 +7762,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c9f364ea-c90b-42bc-a0b4-94cad9d5ebad")
+			(uuid "c3cc3f29-cfee-410d-a68e-6899acaca16a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7774,7 +7774,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8d13aed4-787f-4cbf-b439-8d0db3f428f3")
+			(uuid "2b29dc3a-cd30-4c26-8252-76deb40abbde")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8940,7 +8940,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "233a1b92-04dd-407e-b5a6-7fa0840f934c")
-		(at -301.160176 152.1875)
+		(at -228.9175 9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX22"
 			(at -4.25 -1.75 0)
@@ -11654,7 +11654,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.5u"
 		(layer "F.Cu")
 		(uuid "2bfe2256-29b0-4334-96db-eb46cc7321b2")
-		(at -284.010176 107.0375)
+		(at -109.855 9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX28"
 			(at -4.25 -1.75 0)
@@ -12558,12 +12558,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "2e3ab766-e5cc-4a1d-9f8b-943345c874fd")
-		(at -266.860176 182.2875)
+		(at -362.2675 47.625)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX42"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "4b4a2e65-d854-4b05-93c1-79e0d87f655d")
+			(uuid "1947e119-09a0-4c14-a167-b5aaef7d8934")
 			(effects
 				(font
 					(size 1 1)
@@ -12574,7 +12574,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "cafcbe2f-c49d-4358-bb0b-9e69bf99f8d5")
+			(uuid "13a669c2-4dea-47ec-b164-9cd56cfe7a4e")
 			(effects
 				(font
 					(size 1 1)
@@ -12586,7 +12586,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "386da43b-b7f8-4ac9-af15-f2b778c6cd82")
+			(uuid "bea06453-5d8e-48d0-a87c-604c3b8ded95")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12598,7 +12598,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d2e1ec1e-9bc8-4908-9c88-1e70ed3d1971")
+			(uuid "2ba3d7d9-c7ef-45bb-a1fc-1c1693175570")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14066,7 +14066,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "328ec244-7fca-4069-a536-405a7dd1e4bb")
-		(at -249.710176 122.0875)
+		(at -257.4925 47.625)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX47"
 			(at -4.25 -1.75 0)
@@ -15574,12 +15574,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.25u"
 		(layer "F.Cu")
 		(uuid "355b83fc-33ac-48ce-899d-b76e2c1e244a")
-		(at -232.560176 122.0875)
+		(at -321.78625 66.675)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX56"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "b96b0da2-e8c3-4252-a3cd-deea9daa5328")
+			(uuid "722d2b69-53cd-4fe7-af47-8d216b4a1029")
 			(effects
 				(font
 					(size 1 1)
@@ -15590,7 +15590,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "b1e478d5-d80a-444d-a4c7-b17d0fd35a04")
+			(uuid "8ac84e30-db8c-4207-bf54-39450b9e1e39")
 			(effects
 				(font
 					(size 1 1)
@@ -15602,7 +15602,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "79810600-9cfa-4dbf-a3e0-45a2071a4a82")
+			(uuid "6ab1e767-2869-47bf-9965-3d2f39c92c99")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15614,7 +15614,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "df661493-2699-4fac-94b3-6ced9383b01b")
+			(uuid "f0241ef5-7e77-4d34-a2b9-0fe0014aa8e6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17082,12 +17082,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "36b7c2fb-147e-4d7b-93c0-8a906311dffc")
-		(at -232.560176 167.2375)
+		(at -162.2425 66.675)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX59"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "3f6c486b-8556-4c02-8fbd-a1308fe5b752")
+			(uuid "90b5c49e-8ec9-4ca7-bfaf-1183a436bec9")
 			(effects
 				(font
 					(size 1 1)
@@ -17098,7 +17098,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "d29b6d2c-cd82-4afd-9ba0-4f3634d7c73c")
+			(uuid "531b0abf-b3a4-48bf-9d6b-d5338096c443")
 			(effects
 				(font
 					(size 1 1)
@@ -17110,7 +17110,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4d87a8ba-b5a6-42aa-a069-8d1cf96eae75")
+			(uuid "63ad9153-b12a-4268-a32a-d4a599470182")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17122,7 +17122,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c6d36db1-ada4-45c0-96be-030b9e570b47")
+			(uuid "3d6c2534-0549-4302-a2f8-d8fedf120a86")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17684,7 +17684,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "3b2b3964-eab6-4489-84a5-c6419f024318")
-		(at -284.010176 152.1875)
+		(at -319.405 28.575)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX31"
 			(at -4.25 -1.75 0)
@@ -18890,7 +18890,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "4145dd78-f663-4135-a4d9-fbf8a17dba2b")
-		(at -266.860176 137.1375)
+		(at -167.005 28.575)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX39"
 			(at -4.25 -1.75 0)
@@ -19492,7 +19492,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "42876f2f-732b-44c3-a33e-a677bd9189b5")
-		(at -266.860176 197.3375)
+		(at -333.6925 47.625)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX43"
 			(at -4.25 -1.75 0)
@@ -20094,7 +20094,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "453ef9c4-d3be-4188-8896-92bfcf9c3873")
-		(at -318.310176 197.3375)
+		(at -343.2175 9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX16"
 			(at -4.25 -1.75 0)
@@ -20696,7 +20696,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "48453693-ec53-4bda-8f04-a16d5028d7f3")
-		(at -301.160176 167.2375)
+		(at -209.8675 9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX23"
 			(at -4.25 -1.75 0)
@@ -22360,7 +22360,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "4afdeb45-2248-40a9-acee-480d618130a7")
-		(at -318.310176 107.0375)
+		(at -200.32 -9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX10"
 			(at -4.25 -1.75 0)
@@ -23868,7 +23868,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "50cc6e5e-006a-4961-9628-4e866a327bbe")
-		(at -318.310176 137.1375)
+		(at -162.2425 -9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX12"
 			(at -4.25 -1.75 0)
@@ -24470,12 +24470,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "514d9876-c4b4-41f5-add4-1cac98065f99")
-		(at -198.260176 152.1875)
+		(at -105.0925 66.675)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX76"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "22caacbd-4609-47cd-ac45-fc5d85020653")
+			(uuid "a3f47007-4ade-4da1-9c69-2150a7810813")
 			(effects
 				(font
 					(size 1 1)
@@ -24486,7 +24486,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "ecda04eb-07af-4457-b48c-72935becc5e3")
+			(uuid "d7e4f0a7-81ce-4962-82da-c2657b9d977e")
 			(effects
 				(font
 					(size 1 1)
@@ -24498,7 +24498,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "665d2710-57dc-4947-8c9c-c4c83df64bda")
+			(uuid "2758d79b-7af9-4cb7-81ff-e2de6df01e20")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24510,7 +24510,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6cfad7ae-780f-4079-a96b-cec26ca0059a")
+			(uuid "feabcde3-cb73-40aa-82d1-8ac0a127306d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25072,12 +25072,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "533e199d-3fcc-4634-88a7-621f000e7e93")
-		(at -232.560176 182.2875)
+		(at -143.1925 66.675)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX60"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "8e85ecd2-6560-4ec2-ae8b-6bc56ca48d80")
+			(uuid "9a46eea6-5f92-4796-aa19-db1777b84894")
 			(effects
 				(font
 					(size 1 1)
@@ -25088,7 +25088,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "0fa2ba79-f1d6-46d3-896b-b6f017540c92")
+			(uuid "70fbdeda-377c-4239-8652-77afc9705823")
 			(effects
 				(font
 					(size 1 1)
@@ -25100,7 +25100,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a92d2685-fe80-469c-a8d4-fadfc26e6913")
+			(uuid "f1ba3f6c-358c-4d8b-9b46-944f2fd6ca79")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25112,7 +25112,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "66b075d3-77ab-43a1-b37b-7712b12c23d0")
+			(uuid "e1630696-2c28-4f63-b421-b486ff31ce0c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26721,7 +26721,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "57df67b6-9ddf-4270-a8e6-e868be046aed")
-		(at -198.260176 137.1375)
+		(at -105.0925 47.625)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX75"
 			(at -4.25 -1.75 0)
@@ -27625,7 +27625,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "5af4a2e9-3ba3-400b-a465-cfd897f2da44")
-		(at -318.310176 167.2375)
+		(at -114.65 -9.55)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX14"
 			(at -4.25 -1.75 0)
@@ -28529,12 +28529,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "5b91f19b-79ea-4cab-a905-8187263ca1cf")
-		(at -335.460176 137.1375)
+		(at -333.6925 -9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX3"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "e7c71361-8b8c-4571-b7b4-1409b5e3fba9")
+			(uuid "54e73e75-d683-4c46-8f5e-49ca739e1b86")
 			(effects
 				(font
 					(size 1 1)
@@ -28545,7 +28545,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "04a89488-a2e3-4b3e-930a-5aef8d2620a0")
+			(uuid "d2ca3586-72dc-4ce8-9e09-97a747577eae")
 			(effects
 				(font
 					(size 1 1)
@@ -28557,7 +28557,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "51d6b6b1-044c-413d-a0f9-e3f2099a7336")
+			(uuid "2354eced-0101-4451-b7ed-7c3346f992e7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28569,7 +28569,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7ed39a6f-f945-45e3-96b0-264ceeb7e005")
+			(uuid "598c9c19-985b-4cb8-bc47-932bacc03fa7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29289,7 +29289,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "5ca19d0a-3531-4ec7-94b5-18115fcbc8cb")
-		(at -335.460176 182.2875)
+		(at -276.5425 -9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX6"
 			(at -4.25 -1.75 0)
@@ -30193,7 +30193,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.25u"
 		(layer "F.Cu")
 		(uuid "5de3d229-7b77-4c37-95aa-6279a79cf291")
-		(at -249.710176 227.4375)
+		(at -369.41125 66.675)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX54"
 			(at -4.25 -1.75 0)
@@ -30795,12 +30795,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.5u"
 		(layer "F.Cu")
 		(uuid "5e1e9e13-83eb-4e6a-8a7f-b08fc0747dba")
-		(at -318.310176 182.2875)
+		(at -367.03 9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX15"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "5769089d-db11-43a3-a56e-06c6c420de7b")
+			(uuid "03511044-7d09-4ec5-883f-ce140041a658")
 			(effects
 				(font
 					(size 1 1)
@@ -30811,7 +30811,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "63b20f15-7a3f-4899-8a82-30f9bca562e5")
+			(uuid "60d1948a-b216-497d-8ef3-561697cfa526")
 			(effects
 				(font
 					(size 1 1)
@@ -30823,7 +30823,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fcc3ff6e-ac69-447a-8b8f-e4d38f3f9245")
+			(uuid "23416093-27bb-4f4e-8342-1ff9af961458")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30835,7 +30835,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "be5d11c0-0096-4b67-ae59-05bb911db93f")
+			(uuid "06cc988f-1058-4807-a1fb-ef4c35dba710")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31397,7 +31397,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "5f0e4c67-bf2d-4abb-8d32-73bdaf8b0175")
-		(at -266.860176 122.0875)
+		(at -186.055 28.575)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX38"
 			(at -4.25 -1.75 0)
@@ -31999,7 +31999,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "5f5cc48d-0792-4afa-9a6e-93884cb135fe")
-		(at -318.310176 122.0875)
+		(at -181.2925 -9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX11"
 			(at -4.25 -1.75 0)
@@ -32601,7 +32601,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "6141fc0f-3b76-4453-83cc-4b2a5f66b807")
-		(at -335.460176 197.3375)
+		(at -257.4925 -9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX7"
 			(at -4.25 -1.75 0)
@@ -33203,7 +33203,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "6402a59c-a7cc-4f81-9720-084529b239ae")
-		(at -198.260176 167.2375)
+		(at -86.0425 66.675)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX77"
 			(at -4.25 -1.75 0)
@@ -34709,12 +34709,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "6493b0f3-631c-4082-864c-05c5dbfb1875")
-		(at -266.860176 212.3875)
+		(at -314.6425 47.625)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX44"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "4e900ac1-ce2f-49c2-88ce-6a098f714f71")
+			(uuid "4d38391c-1c7c-42ad-8cb3-ed225fcefdf9")
 			(effects
 				(font
 					(size 1 1)
@@ -34725,7 +34725,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "cdded869-24ea-48c1-b2ee-14baa493f8a1")
+			(uuid "aace9f87-467e-4465-aadb-e2a096543fdc")
 			(effects
 				(font
 					(size 1 1)
@@ -34737,7 +34737,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8d99dfaa-749b-4644-a240-fa60b080a015")
+			(uuid "01f4f614-ec2e-4b65-a999-72e67125d6ca")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34749,7 +34749,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5f1020ff-0064-4b8e-a8e4-7a82119e7222")
+			(uuid "725b7889-dfe6-4c8d-9b4d-c797de49dab0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36217,12 +36217,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "68137cd6-e493-4c3d-bb9c-dd39bd034a6c")
-		(at -318.310176 212.3875)
+		(at -324.1675 9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX17"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "eada36d1-7369-48a4-85bb-d4f193e5efd5")
+			(uuid "b8f15d25-d3d6-44bf-9054-7f5d76f90f2c")
 			(effects
 				(font
 					(size 1 1)
@@ -36233,7 +36233,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "d0d0ef6c-d876-40b4-a52d-cb3f8a176186")
+			(uuid "c0169572-c050-4e99-b28f-9ed2df7ab896")
 			(effects
 				(font
 					(size 1 1)
@@ -36245,7 +36245,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a1be02da-1415-4267-b8c3-382c17087e61")
+			(uuid "8d219c91-6ed9-474b-9726-34b7110bb37c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36257,7 +36257,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "77e96257-87fa-4f1c-8fe0-53dc29def009")
+			(uuid "39d0e68f-1cf0-4d5e-8c3a-189535b0505e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37121,12 +37121,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "6a7c6e8e-6958-4500-94d2-0c71d3640992")
-		(at -284.010176 197.3375)
+		(at -262.255 28.575)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX34"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "ba5460c6-86be-40d3-a784-ee886f3ba9cd")
+			(uuid "c374405b-73d8-4ca0-813c-c4f957753e30")
 			(effects
 				(font
 					(size 1 1)
@@ -37137,7 +37137,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "220a4ea6-0e2e-4657-9b01-7df7874aa26c")
+			(uuid "a0aecb2f-d433-48b5-8b5f-9537e0cfd050")
 			(effects
 				(font
 					(size 1 1)
@@ -37149,7 +37149,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "56420660-ddea-4409-8bfe-458b2d7078a7")
+			(uuid "4554aade-0355-4d57-9f0d-ec73b7d38e85")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37161,7 +37161,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "186ff8f0-7a80-43c3-b139-85f56c38d169")
+			(uuid "4bcbbcaf-766b-414a-92be-a83faa3b38d1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37723,7 +37723,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.75u"
 		(layer "F.Cu")
 		(uuid "6c25c4b0-334e-4f48-80a1-dbb55587d4aa")
-		(at -284.010176 122.0875)
+		(at -364.64875 28.575)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX29"
 			(at -4.25 -1.75 0)
@@ -38627,7 +38627,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "6d190929-a83b-4225-a9ab-06b6e5540f91")
-		(at -318.310176 152.1875)
+		(at -143.1925 -9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX13"
 			(at -4.25 -1.75 0)
@@ -39229,7 +39229,7 @@
 	(footprint "PCM_marbastlib-mx:STAB_MX_P_6.25u"
 		(layer "F.Cu")
 		(uuid "6e246cae-490c-4951-a418-b606ab98cf33")
-		(at 90.4875 123.825)
+		(at -250.34875 66.675)
 		(descr "Footprint for Cherry Clip/Screw in type stabilizers, 6.25u")
 		(property "Reference" "S1"
 			(at 0 0 0)
@@ -39626,7 +39626,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "6e5c0441-d5ad-47a0-acb6-884964318e96")
-		(at -249.710176 137.1375)
+		(at -238.4425 47.625)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX48"
 			(at -4.25 -1.75 0)
@@ -40990,7 +40990,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "7770e72b-2318-4305-bbb9-6424383fecf8")
-		(at -249.710176 107.0375)
+		(at -276.5425 47.625)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX46"
 			(at -4.25 -1.75 0)
@@ -42496,7 +42496,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "77feb377-76e5-4c28-a006-c5d9e1a7025c")
-		(at -198.260176 182.2875)
+		(at -86.0425 -9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX78"
 			(at -4.25 -1.75 0)
@@ -43098,7 +43098,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "78091834-f347-4251-9ec6-58913264a289")
-		(at -198.260176 227.4375)
+		(at -86.0425 47.625)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX81"
 			(at -4.25 -1.75 0)
@@ -44304,12 +44304,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "7bb3f00c-a0fa-4f01-8b86-ae93181b02f1")
-		(at -301.160176 212.3875)
+		(at -152.7175 9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX26"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "a426bf64-1957-4338-823e-f5c2520c7f32")
+			(uuid "4e44f899-d557-46e1-ad96-f0f926e55944")
 			(effects
 				(font
 					(size 1 1)
@@ -44320,7 +44320,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "8c57cfc2-2e1a-41bb-a35e-e267919b104c")
+			(uuid "07e37d22-537e-4b22-b765-fe047b3c0d15")
 			(effects
 				(font
 					(size 1 1)
@@ -44332,7 +44332,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a267c9b1-a838-442c-b4ed-cd7e1c888478")
+			(uuid "d564a82d-cb78-4da2-8ec0-6d48c49bb1a6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44344,7 +44344,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a89a81e9-aae6-48ac-9a97-8ab47c1fbc1c")
+			(uuid "c116eec9-6fdd-487b-8491-5dd1527dd0eb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -45668,7 +45668,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "81aea32a-c5cc-4649-88cd-9dfc16c99702")
-		(at -284.010176 137.1375)
+		(at -338.455 28.575)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX30"
 			(at -4.25 -1.75 0)
@@ -46270,7 +46270,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "81f3d4c5-05db-48e6-b0bb-08dd01d403ce")
-		(at -301.160176 122.0875)
+		(at -267.0175 9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX20"
 			(at -4.25 -1.75 0)
@@ -47476,12 +47476,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "83047ad1-b14d-46e4-b337-c4cf905156ae")
-		(at -232.560176 197.3375)
+		(at -124.1425 66.675)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX61"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "d23103b7-18d8-4b87-9c5b-275db354aeeb")
+			(uuid "fd681f5a-0b7a-4e7b-8a0d-cd1f882aff9c")
 			(effects
 				(font
 					(size 1 1)
@@ -47492,7 +47492,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "b58c0616-77b6-48bb-a67d-b05f7585dd97")
+			(uuid "b49638fd-22c0-4e08-bcca-29e191d4271f")
 			(effects
 				(font
 					(size 1 1)
@@ -47504,7 +47504,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a280f373-f82e-45be-9f0e-3c21a8a0eddc")
+			(uuid "8873d7e3-0716-402e-aa3d-319424c9301c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -47516,7 +47516,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dd8a0e56-ae27-4416-92e6-d94ccd1aeec2")
+			(uuid "494423e8-fb3f-440e-a721-9395c9d0d9e0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -48838,7 +48838,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "8cd80670-c965-4728-bb48-f6ab77cf6c78")
-		(at -284.010176 182.2875)
+		(at -281.305 28.575)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX33"
 			(at -4.25 -1.75 0)
@@ -50042,12 +50042,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "9884a5d6-071a-4d34-a0d1-ca397b413987")
-		(at -198.260176 197.3375)
+		(at -86.0425 9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX79"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "1c3352d5-f4ae-4417-aad4-b03e8ac94491")
+			(uuid "5a39c1b4-92b3-46d3-884f-dd0c1f66043d")
 			(effects
 				(font
 					(size 1 1)
@@ -50058,7 +50058,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "9b507d52-d800-4b3d-85bd-ee962352c733")
+			(uuid "bae8bc27-3d62-41a5-9109-3d6e05bd7bcf")
 			(effects
 				(font
 					(size 1 1)
@@ -50070,7 +50070,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1be96a15-a0dd-4164-8f88-4de83979a1fa")
+			(uuid "dc942fd1-e556-4c84-aa16-0ac432b4f04c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -50082,7 +50082,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d147ad1b-1f02-4b4a-9ecc-a826e585ce73")
+			(uuid "91976469-1f77-4ee6-ac90-6c9349d47839")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -51104,7 +51104,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "99c4c84a-e8c8-4330-8b52-51fd39f0ca14")
-		(at -301.160176 182.2875)
+		(at -190.8175 9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX24"
 			(at -4.25 -1.75 0)
@@ -52008,7 +52008,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "99f7242b-7ed5-45be-ba6d-73e772925132")
-		(at -335.460176 107.0375)
+		(at -371.7925 -9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX1"
 			(at -4.25 -1.75 0)
@@ -53672,7 +53672,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "9b0fa027-88cc-4964-97ea-4fd4ece7f85f")
-		(at -266.860176 227.4375)
+		(at -295.5925 47.625)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX45"
 			(at -4.25 -1.75 0)
@@ -55496,7 +55496,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "a4f89671-b25b-43fe-a84e-ffd853953b07")
-		(at -266.860176 107.0375)
+		(at -205.105 28.575)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX37"
 			(at -4.25 -1.75 0)
@@ -56256,12 +56256,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.25u"
 		(layer "F.Cu")
 		(uuid "a5261c1b-3836-4a45-a603-9a90689f8d83")
-		(at -232.560176 107.0375)
+		(at -345.59875 66.675)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX55"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "97beb065-2794-4add-b590-5a76e9313d22")
+			(uuid "047b8b69-f0e6-4063-9202-6e3452b08cfe")
 			(effects
 				(font
 					(size 1 1)
@@ -56272,7 +56272,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "67da60b2-2a89-4109-9bce-9fb87f12aa50")
+			(uuid "8792ad75-1821-4c5a-972c-b4c70a729dd9")
 			(effects
 				(font
 					(size 1 1)
@@ -56284,7 +56284,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8f006435-6f46-42c9-a49a-c6dc98eaecd8")
+			(uuid "0f6ef5f9-98fb-4c61-bff0-c80979dc1f49")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -56296,7 +56296,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "128c00b6-6a7f-43b2-8109-78bd81c14f64")
+			(uuid "d092e28c-6fb6-4dc2-85b5-63d2db1707ea")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -58420,12 +58420,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "ac12269c-7e4e-46cd-9f99-92a70d8e06e1")
-		(at -318.310176 227.4375)
+		(at -305.1175 9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX18"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "dda1da34-ac03-4ca9-90ce-85e321692334")
+			(uuid "7a218b20-463e-418e-b03c-48d0f157c29b")
 			(effects
 				(font
 					(size 1 1)
@@ -58436,7 +58436,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "3d47b5ec-bcc2-411e-b124-65973db88af0")
+			(uuid "14106665-b966-4a2c-b267-2348154d6443")
 			(effects
 				(font
 					(size 1 1)
@@ -58448,7 +58448,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "08cde47b-b801-4f4d-a6b6-513dcc27f4d3")
+			(uuid "92f727e9-efd0-4e83-952b-072094b62ebf")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -58460,7 +58460,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "72d7279c-aa3f-432e-a077-c77d64afb09d")
+			(uuid "9c6e41b1-1c2a-4c9e-8e6a-fc7194699e32")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -59022,7 +59022,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "ac8957e1-a71c-466d-95b2-bab7afb34a60")
-		(at -335.460176 212.3875)
+		(at -238.4425 -9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX8"
 			(at -4.25 -1.75 0)
@@ -59624,7 +59624,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "acce541a-29d3-4832-8922-3e182ae9145a")
-		(at -301.160176 107.0375)
+		(at -286.0675 9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX19"
 			(at -4.25 -1.75 0)
@@ -61430,12 +61430,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "b09cc9d7-d443-4e4c-ba3b-4a6bdf13a4fd")
-		(at -335.460176 122.0875)
+		(at -352.7425 -9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX2"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "03f32189-66fd-4c41-9974-003f652b5a2a")
+			(uuid "fd68cf3a-cb85-4517-95cc-cb4d3afdf3fa")
 			(effects
 				(font
 					(size 1 1)
@@ -61446,7 +61446,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "fa12e5c4-5b4d-4290-9f0b-0b32a8e8e964")
+			(uuid "0bc5efb6-1a73-495b-90b5-4ea5226983c0")
 			(effects
 				(font
 					(size 1 1)
@@ -61458,7 +61458,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a56a2377-f1aa-4982-b323-2584a6bd88b2")
+			(uuid "95575900-39fe-4829-b960-3b3ac340d2b6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -61470,7 +61470,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f7a6db80-3903-48a0-bf4e-39d3cbe877c4")
+			(uuid "b8ff9421-3e10-47e2-88b8-261eb20d960a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -62032,7 +62032,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "b2276411-4800-41ae-9223-c2fe746532dd")
-		(at -335.460176 227.4375)
+		(at -219.3925 -9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX9"
 			(at -4.25 -1.75 0)
@@ -64100,7 +64100,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "bc6b4268-2726-4a06-a181-2e7c7309da8c")
-		(at -335.460176 152.1875)
+		(at -314.6425 -9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX4"
 			(at -4.25 -1.75 0)
@@ -65004,12 +65004,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "c47499fb-684b-4d15-b7ac-659bddff2a2f")
-		(at -232.560176 152.1875)
+		(at -181.2925 66.675)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX58"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "e3bbcc11-7cd7-4f17-8ea3-5def0dbe403b")
+			(uuid "3e6fdb53-c6de-4176-ae6b-4c01e44fd1ed")
 			(effects
 				(font
 					(size 1 1)
@@ -65020,7 +65020,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "4a1fdde4-7761-4bdd-b0a1-28256437c87b")
+			(uuid "cefb4e3c-b4f2-43ff-978e-098b7eb5c1c0")
 			(effects
 				(font
 					(size 1 1)
@@ -65032,7 +65032,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "00b10091-95ea-4d5a-a492-9d936f5e5548")
+			(uuid "6d9720c6-5d26-4ddd-8716-55aafefce844")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -65044,7 +65044,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "aae16517-85f2-4dda-a518-945092aef4f8")
+			(uuid "06ddebaa-717d-4c68-986b-c34d22318331")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -65606,7 +65606,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "c536fd6b-6ea3-46d5-8f65-e7af29436c5b")
-		(at -266.860176 152.1875)
+		(at -147.955 28.575)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX40"
 			(at -4.25 -1.75 0)
@@ -66208,7 +66208,7 @@
 	(footprint "PCM_marbastlib-mx:STAB_MX_P_2.25u"
 		(layer "F.Cu")
 		(uuid "c661335b-c0b8-4115-98f5-d8da5ac4c067")
-		(at 92.86875 84.3689)
+		(at -116.99875 28.575)
 		(descr "Footprint for Cherry Clip/Screw in type stabilizers, 2.25u, plated")
 		(property "Reference" "S4"
 			(at 0 0 0)
@@ -66605,7 +66605,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "c7ddf53b-c4bc-4678-b480-1d45f4894d1e")
-		(at -249.710176 197.3375)
+		(at -162.2425 47.625)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX52"
 			(at -4.25 -1.75 0)
@@ -67207,7 +67207,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "c8e5f7ef-0ab4-4966-b307-e0b48a82c133")
-		(at -301.160176 137.1375)
+		(at -247.9675 9.525)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX21"
 			(at -4.25 -1.75 0)
@@ -68571,7 +68571,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "cdc5b2e8-d222-4564-8d82-441dd82471af")
-		(at -284.010176 167.2375)
+		(at -300.355 28.575)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX32"
 			(at -4.25 -1.75 0)
@@ -69935,7 +69935,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "d3179a4a-6b84-4a49-ba22-a67b3ce42e4f")
-		(at -198.260176 212.3875)
+		(at -86.0425 28.575)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX80"
 			(at -4.25 -1.75 0)
@@ -72045,7 +72045,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "db5d6be4-1e46-46d6-bd3a-620ce909ace5")
-		(at -249.710176 212.3875)
+		(at -133.6675 47.625)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX53"
 			(at -4.25 -1.75 0)
@@ -73550,11 +73550,11 @@
 			)
 		)
 	)
-	(footprint "PCM_marbastlib-mx:STAB_MX_P_2.25u"
+	(footprint "PCM_marbastlib-mx:STAB_MX_P_2u"
 		(layer "F.Cu")
 		(uuid "e2ec8c6a-e34f-4d38-acdb-e7918c09773b")
-		(at 92.86875 43.9011)
-		(descr "Footprint for Cherry Clip/Screw in type stabilizers, 2.25u, plated")
+		(at -362.2675 47.625)
+		(descr "Footprint for Cherry Clip/Screw in type stabilizers, 2u")
 		(property "Reference" "S2"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -73612,8 +73612,8 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -21.43125 -9.525)
-			(end -21.43125 9.525)
+			(start -19.05 -9.525)
+			(end -19.05 9.525)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -73622,18 +73622,18 @@
 			(uuid "6598e35f-3d2f-454f-8f60-13bce06db259")
 		)
 		(fp_line
-			(start -21.43125 -9.525)
-			(end 21.43125 -9.525)
+			(start -19.05 -9.525)
+			(end 19.05 -9.525)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "Dwgs.User")
-			(uuid "87651e21-200b-4eba-8a32-6f088b747fde")
+			(uuid "b3958841-ab57-4592-876e-1cdc72fcef80")
 		)
 		(fp_line
-			(start -21.43125 9.525)
-			(end 21.43125 9.525)
+			(start -19.05 9.525)
+			(end 19.05 9.525)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -73722,14 +73722,14 @@
 			(uuid "368ac502-4fd5-44d9-8cb3-cfe68d4a4ffe")
 		)
 		(fp_line
-			(start 21.43125 -9.525)
-			(end 21.43125 9.525)
+			(start 19.05 -9.525)
+			(end 19.05 9.525)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "Dwgs.User")
-			(uuid "b3958841-ab57-4592-876e-1cdc72fcef80")
+			(uuid "87651e21-200b-4eba-8a32-6f088b747fde")
 		)
 		(fp_line
 			(start -15.28125 -5.499999)
@@ -74410,7 +74410,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "e49e484b-3822-4f3b-93f8-c6ddf9d644c0")
-		(at -249.710176 182.2875)
+		(at -181.2925 47.625)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX51"
 			(at -4.25 -1.75 0)
@@ -75012,12 +75012,12 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "e51c1eba-0d7d-445a-b97b-0a1480667b0c")
-		(at -249.710176 152.1875)
+		(at -219.3925 47.625)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX49"
 			(at -4.25 -1.75 0)
 			(layer "F.SilkS")
-			(uuid "85235dcd-04dd-4cc7-bd63-bfe0ba1b683c")
+			(uuid "5773fe27-37fc-47d4-a6b5-0f6192a96d78")
 			(effects
 				(font
 					(size 1 1)
@@ -75028,7 +75028,7 @@
 		(property "Value" "MX_SW_HS"
 			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "e7387575-9abd-4c5f-9a56-15b20a4df97b")
+			(uuid "7744b9f8-ee39-436d-acf8-41973a3b5b48")
 			(effects
 				(font
 					(size 1 1)
@@ -75040,7 +75040,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1d68529c-57e9-4e97-ab52-2713538710c9")
+			(uuid "c1bfa604-b04a-482a-b46f-7a2a34b7fc3a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -75052,7 +75052,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6755e6f2-b3ee-4d3a-a257-418365b7862a")
+			(uuid "1d00c4f4-9d04-4054-a4f2-fba82ffb8e59")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -76520,7 +76520,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "ea56bb66-e18a-427f-ba9e-c6237f20e6e4")
-		(at -249.710176 167.2375)
+		(at -200.3425 47.625)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX50"
 			(at -4.25 -1.75 0)
@@ -78430,7 +78430,7 @@
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 		(layer "F.Cu")
 		(uuid "f633d86c-7c25-42a3-aecb-8ca7ea40f303")
-		(at -284.010176 227.4375)
+		(at -224.155 28.575)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX36"
 			(at -4.25 -1.75 0)
@@ -79633,11 +79633,11 @@
 			)
 		)
 	)
-	(footprint "PCM_marbastlib-mx:STAB_MX_P_2.75u"
+	(footprint "PCM_marbastlib-mx:STAB_MX_P_2u"
 		(layer "F.Cu")
 		(uuid "fc428cd6-350d-4685-972f-44ba8d2030e8")
-		(at 92.86875 64.135)
-		(descr "Footprint for Cherry Clip/Screw in type stabilizers, 2.75u")
+		(at -133.6675 47.625)
+		(descr "Footprint for Cherry Clip/Screw in type stabilizers, 2u")
 		(property "Reference" "S3"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -79695,34 +79695,34 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -26.19375 -9.525)
-			(end -26.19375 9.525)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "Dwgs.User")
-			(uuid "84fd78e9-7b95-4f81-a7e6-f9f38a4b73c3")
-		)
-		(fp_line
-			(start -26.19375 -9.525)
-			(end 26.19375 -9.525)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "Dwgs.User")
-			(uuid "0b6f751e-34fe-4562-a92c-b7e98309fec5")
-		)
-		(fp_line
-			(start -26.19375 9.525)
-			(end 26.19375 9.525)
+			(start -19.05 -9.525)
+			(end -19.05 9.525)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "Dwgs.User")
 			(uuid "ea8f5486-5ef1-4a37-b653-5594d709ba00")
+		)
+		(fp_line
+			(start -19.05 -9.525)
+			(end 19.05 -9.525)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "1b6c254d-cb61-4dd2-ba5b-b0ff8db8b330")
+		)
+		(fp_line
+			(start -19.05 9.525)
+			(end 19.05 9.525)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "84fd78e9-7b95-4f81-a7e6-f9f38a4b73c3")
 		)
 		(fp_line
 			(start -7 -7)
@@ -79805,14 +79805,14 @@
 			(uuid "54fd5813-750c-4f3a-a5ec-e7ea8aedcd64")
 		)
 		(fp_line
-			(start 26.19375 -9.525)
-			(end 26.19375 9.525)
+			(start 19.05 -9.525)
+			(end 19.05 9.525)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "Dwgs.User")
-			(uuid "1b6c254d-cb61-4dd2-ba5b-b0ff8db8b330")
+			(uuid "0b6f751e-34fe-4562-a92c-b7e98309fec5")
 		)
 		(fp_line
 			(start -15.28125 -5.499999)
