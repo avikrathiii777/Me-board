@@ -1201,6 +1201,410 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:RotaryEncoder_Switch"
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 6.604 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "RotaryEncoder_Switch"
+				(at 0 -6.604 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -3.81 4.064 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 6.604 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "rotary switch encoder switch push button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "RotaryEncoder*Switch*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RotaryEncoder_Switch_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 2.54) (xy -3.81 2.54) (xy -3.81 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 0) (xy -3.81 0) (xy -3.81 -1.016) (xy -3.302 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.54) (xy -3.81 -2.54) (xy -3.81 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -4.318 0) (xy -3.81 0) (xy -3.81 1.016) (xy -3.302 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.81 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -1.778) (xy -0.635 1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -0.381 0)
+					(radius 1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.381 -1.778) (xy -0.381 1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.381 -2.794)
+					(mid -3.0988 -0.0635)
+					(end -0.381 2.667)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.127 1.778) (xy -0.127 -1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 2.921) (xy -0.508 2.667) (xy 0.127 2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 -3.048) (xy -0.508 -2.794) (xy 0.127 -2.413)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 1.016) (xy 3.81 -1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 0) (xy 3.429 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 4.318 1.016)
+					(radius 0.127)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 4.318 -1.016)
+					(radius 0.127)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 4.318 2.54) (xy 4.318 1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 4.318 -2.54) (xy 4.318 -1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RotaryEncoder_Switch_1_1"
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "S1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "S2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "MCU_ST_STM32F0:STM32F078RBTx"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4078,6 +4482,12 @@
 		(uuid "399d5e42-0337-4e7f-9c31-c4174648a2b7")
 	)
 	(junction
+		(at 149.86 5.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "39d122ae-bd8c-49d9-9a02-6ad0d6ff19b3")
+	)
+	(junction
 		(at 58.42 5.08)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4286,6 +4696,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6b184bcd-6a94-410a-aad1-3322a6073fe3")
+	)
+	(junction
+		(at 161.29 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b4d4868-36b8-4142-a5f5-26b12066320f")
 	)
 	(junction
 		(at 115.57 123.19)
@@ -4582,6 +4998,12 @@
 		(uuid "b4d541a5-d2e8-43f4-9e34-a91ee806cbc0")
 	)
 	(junction
+		(at 161.29 -7.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b4d691ee-5376-41dc-a3d1-72394323a825")
+	)
+	(junction
 		(at 161.29 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4676,12 +5098,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cec55592-be52-4475-8c98-80be20854fcc")
-	)
-	(junction
-		(at 161.29 15.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cf395df9-05e9-4cd7-8b62-dae469c5b0a7")
 	)
 	(junction
 		(at 68.58 88.9)
@@ -4834,10 +5250,6 @@
 		(uuid "fd0f4c23-e4b7-496b-a858-65e7a4fc8aed")
 	)
 	(no_connect
-		(at 76.2 148.59)
-		(uuid "16d31e15-43a4-4d71-8f71-70922de134a8")
-	)
-	(no_connect
 		(at 93.98 148.59)
 		(uuid "2495b271-5598-463d-ae25-b34f6bffb9e7")
 	)
@@ -4880,10 +5292,6 @@
 	(no_connect
 		(at 116.84 148.59)
 		(uuid "549c1d94-12da-454f-a7df-e12672ec2491")
-	)
-	(no_connect
-		(at 73.66 148.59)
-		(uuid "56163344-df79-41a4-832f-127b38a46835")
 	)
 	(no_connect
 		(at 124.46 148.59)
@@ -5507,6 +5915,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 -2.54) (xy 176.53 -2.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d8ca05e-a299-49e4-9a56-c2f7951ca433")
+	)
+	(wire
+		(pts
 			(xy 161.29 55.88) (xy 161.29 76.2)
 		)
 		(stroke
@@ -5597,16 +6015,6 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 -15.24) (xy 161.29 15.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b057531-1d26-468c-9730-1a66943997c4")
-	)
-	(wire
-		(pts
 			(xy 214.63 120.65) (xy 214.63 119.38)
 		)
 		(stroke
@@ -5654,6 +6062,16 @@
 			(type default)
 		)
 		(uuid "52bc8382-2dd2-4c31-b7dd-589d94852d07")
+	)
+	(wire
+		(pts
+			(xy 161.29 -15.24) (xy 161.29 -7.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55ef4cac-cfaf-4b00-97a0-de5af1f56dd8")
 	)
 	(wire
 		(pts
@@ -5814,6 +6232,16 @@
 			(type default)
 		)
 		(uuid "6cf4a72e-4b0d-4335-926d-67c9b7e4e8be")
+	)
+	(wire
+		(pts
+			(xy 161.29 -7.62) (xy 162.56 -7.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cf96c1a-7962-4687-955c-83c3a29792ae")
 	)
 	(wire
 		(pts
@@ -6437,6 +6865,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 -7.62) (xy 161.29 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4599159-f03f-4bad-aea7-6876cd906e2e")
+	)
+	(wire
+		(pts
 			(xy 88.9 48.26) (xy 99.06 48.26)
 		)
 		(stroke
@@ -6907,6 +7345,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 5.08) (xy 162.56 5.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc645abf-8ea2-4532-b501-19b45a140b29")
+	)
+	(wire
+		(pts
 			(xy 53.34 -15.24) (xy 53.34 -7.62)
 		)
 		(stroke
@@ -7054,6 +7502,16 @@
 			(type default)
 		)
 		(uuid "ecc95600-1e8a-43dc-ad82-51be9ba5f716")
+	)
+	(wire
+		(pts
+			(xy 177.8 -7.62) (xy 176.53 -7.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee44b70c-c53c-41b9-a36b-968b570313fe")
 	)
 	(wire
 		(pts
@@ -7344,6 +7802,30 @@
 		(uuid "18419c3c-ab95-4bc3-83f2-dc37ae6f448b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 60.96 140.6458 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "ENC_A"
+		(shape input)
+		(at 73.66 148.59 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2159b9f9-911b-432e-b6b5-413718d9b07d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 139.7991 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7703,6 +8185,30 @@
 			)
 		)
 	)
+	(global_label "ENC_B"
+		(shape input)
+		(at 176.53 -7.62 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6f4beea6-5318-4c4b-848b-c6f659ba93b5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 185.5023 -7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "Column4"
 		(shape input)
 		(at 96.52 184.15 270)
@@ -7850,6 +8356,30 @@
 					(size 1.27 1.27)
 					(thickness 0.254)
 					(bold yes)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "ENC_B"
+		(shape input)
+		(at 76.2 148.59 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8835e55d-3a5c-4e4e-8ace-bf1c524afb4d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 139.6177 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 				(justify left)
 			)
@@ -8072,6 +8602,30 @@
 					(size 1.27 1.27)
 					(thickness 0.254)
 					(bold yes)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "ENC_A"
+		(shape input)
+		(at 176.53 -2.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "afd3ea5a-dc57-4d7f-a04b-4ee4504792d5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 185.3209 -2.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 				(justify left)
 			)
@@ -8850,6 +9404,84 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "D40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 177.8 -5.08 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0397b7c0-f033-4052-849c-1417379bb6fd")
+		(property "Reference" "#PWR023"
+			(at 184.15 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 180.34 -5.08 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 177.8 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b6f75441-cefc-49d2-8a9b-bb4cc3676c3b")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -12332,6 +12964,110 @@
 	)
 	(symbol
 		(lib_id "Device:D")
+		(at 162.56 1.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "31197d7c-9272-4a9f-a762-e4ea3e684a6a")
+		(property "Reference" "D82"
+			(at 165.1 -0.0001 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 165.1 2.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 162.56 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 162.56 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 162.56 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 162.56 1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6372aff4-3b14-4673-9a02-611d1ec8d42f")
+		)
+		(pin "1"
+			(uuid "26480152-af61-4746-ac07-7bdabfd053b7")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "D82")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
 		(at 38.1 44.45 90)
 		(unit 1)
 		(body_style 1)
@@ -15397,6 +16133,94 @@
 			(project "Me-Board"
 				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
 					(reference "MX69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:RotaryEncoder_Switch")
+		(at 170.18 -5.08 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5af03e8f-b1ff-44c9-9364-343fc80b85d9")
+		(property "Reference" "SW1"
+			(at 172.212 -12.954 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RotaryEncoder_Switch"
+			(at 174.244 -11.176 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 -1.016 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 1.524 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
+			(at 170.18 -5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A"
+			(uuid "f1c33ca7-1fb6-40ba-bc08-cae2ee28facf")
+		)
+		(pin "C"
+			(uuid "f50f6349-2df2-457a-bdc8-fe44107dd893")
+		)
+		(pin "S1"
+			(uuid "31fba5a9-fdc7-4d18-a51e-d51b9afe316f")
+		)
+		(pin "B"
+			(uuid "4bc82367-9d92-452c-a8c2-823ad34a7493")
+		)
+		(pin "S2"
+			(uuid "0448676c-d069-452c-bce7-2d7fb6277049")
+		)
+		(instances
+			(project "Me-Board"
+				(path "/2b2bb8af-ba88-4abb-b3f2-d00e441d5f20"
+					(reference "SW1")
 					(unit 1)
 				)
 			)
