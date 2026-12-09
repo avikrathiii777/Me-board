@@ -91,13 +91,13 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "012a351d-0ffe-47f5-bfe5-dde934228af1")
-		(at -204.505 243.8375)
+		(at -373.6025 74.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D54"
 			(at 3.81 -2.12 0)
 			(layer "F.SilkS")
-			(uuid "3a5bba91-12cb-40a7-9801-399059bff1b5")
+			(uuid "19e4bd01-10c4-4db9-8e81-7a55c053c7a3")
 			(effects
 				(font
 					(size 1 1)
@@ -108,7 +108,7 @@
 		(property "Value" "D"
 			(at 3.81 2.12 0)
 			(layer "F.Fab")
-			(uuid "b3c5b04b-47ef-4986-a617-724eb3913813")
+			(uuid "1e069c6b-5acf-4712-a273-186941ca021b")
 			(effects
 				(font
 					(size 1 1)
@@ -120,7 +120,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "06fad89c-7c41-4a2d-9773-c76377a0986c")
+			(uuid "66acb8ed-31ff-4755-b73c-2bdcd80c9e5e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -131,7 +131,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ed580911-c25a-4cc3-b83f-d11b15043275")
+			(uuid "3fd68624-a948-45c2-b25a-b475cb574c46")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -995,7 +995,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "02ff80e7-0160-46b2-af2c-4fe5f3a24050")
-		(at -193.735 254.4875)
+		(at -108.6025 -36.6)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D74"
@@ -1455,7 +1455,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "039f9579-4795-4086-a93e-a4f640c59a31")
-		(at -215.275 275.7875)
+		(at -281.1025 55.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D46"
@@ -3119,7 +3119,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "065f2497-3bfa-4d24-a3c4-b79d568b04d6")
-		(at -204.505 268.6875)
+		(at -127.9125 74.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D61"
@@ -3421,7 +3421,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "0a831be8-7018-4b3c-839c-90cea8bfa4dd")
-		(at -204.505 261.5875)
+		(at -166.4125 74.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D59"
@@ -4927,13 +4927,13 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "12f901d0-69af-4799-9a68-55c506b93d4a")
-		(at -226.045 258.0375)
+		(at -194.6025 17.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D24"
 			(at 3.81 -2.12 0)
 			(layer "F.SilkS")
-			(uuid "ae8909b3-6124-4dd1-8ced-ef2f213403de")
+			(uuid "1e146123-6270-4650-99c4-c3efeaf5ca7a")
 			(effects
 				(font
 					(size 1 1)
@@ -4944,7 +4944,7 @@
 		(property "Value" "D"
 			(at 3.81 2.12 0)
 			(layer "F.Fab")
-			(uuid "a02e2656-6ef1-4bd5-8f7f-2aff61bdcb57")
+			(uuid "6eb69840-a252-4a8f-b57f-70cb9946860a")
 			(effects
 				(font
 					(size 1 1)
@@ -4956,7 +4956,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "56a5cc42-80ac-4d76-a915-74779895eb99")
+			(uuid "ceab2ba8-5266-459f-9c33-ab0c4227aa43")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4967,7 +4967,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2867f0e7-3662-4135-bc6e-c6ddfba97a7c")
+			(uuid "e0c759a3-b00d-4b00-b288-a5d97100ce30")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5831,7 +5831,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "1862b3d7-02ea-4393-b2a9-891528b65513")
-		(at -236.815 254.4875)
+		(at -279.6025 -1.1)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D6"
@@ -7892,7 +7892,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "208f27d8-b06e-45cf-b81c-75ce02977336")
-		(at -215.275 293.5375)
+		(at -185.9125 55.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D51"
@@ -8194,7 +8194,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "222e98e5-25aa-4fd6-bf9a-3b1caa3344bc")
-		(at -204.505 279.3375)
+		(at -318.6025 -36.6)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D64"
@@ -9098,7 +9098,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "239cd31b-7c44-483e-9e27-2bdef0fe2318")
-		(at -215.275 254.4875)
+		(at -152.4125 36.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D40"
@@ -9400,7 +9400,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "23a39739-b557-47d9-82d2-57fec8a9420a")
-		(at -193.735 258.0375)
+		(at -109.1025 55.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D75"
@@ -9702,13 +9702,13 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "25676594-91fc-44e7-8b25-4d7311951b0a")
-		(at -226.045 254.4875)
+		(at -213.4125 17.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D23"
 			(at 3.81 -2.12 0)
 			(layer "F.SilkS")
-			(uuid "07880110-91d5-4926-a794-42344185e639")
+			(uuid "28987683-9b6c-420e-92a0-7d858abd0414")
 			(effects
 				(font
 					(size 1 1)
@@ -9719,7 +9719,7 @@
 		(property "Value" "D"
 			(at 3.81 2.12 0)
 			(layer "F.Fab")
-			(uuid "2f8ee8c4-1784-43d7-8576-8a91beb2925b")
+			(uuid "6a19f872-baa5-41cc-91f8-aa540590338c")
 			(effects
 				(font
 					(size 1 1)
@@ -9731,7 +9731,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "63a20b00-46bc-4e1c-b3d8-30e651452a70")
+			(uuid "59b5b1dc-08c4-4b72-8c81-f4b64336ddf0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9742,7 +9742,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "577856ed-8753-452d-ada8-2f14a55a29c2")
+			(uuid "c05aab5e-3c7a-4000-ad15-76b3e0c03c38")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10004,7 +10004,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "271a407c-7def-406b-bb38-817eb135747e")
-		(at -236.815 261.5875)
+		(at -241.9125 -1.1)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D8"
@@ -10306,7 +10306,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "28fbf7cd-6f0b-46de-bfb6-89533f1e1497")
-		(at -193.735 236.7375)
+		(at -213.6025 -36.6)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D69"
@@ -11812,7 +11812,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "2c1ad9e6-87d9-484e-b4f5-f291f23cfd27")
-		(at -215.275 236.7375)
+		(at -246.4125 36.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D35"
@@ -12716,7 +12716,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "2e4aa9a6-66d3-4a25-be47-270fbd160bc4")
-		(at -226.045 272.2375)
+		(at -113.4125 17.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D28"
@@ -13018,7 +13018,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "2ec0f338-0eb6-4816-a3ad-3c1b0decfb8e")
-		(at -215.275 261.5875)
+		(at -365.6025 55.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D42"
@@ -13320,7 +13320,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "30fc0943-1298-4159-ae1b-250216d468aa")
-		(at -215.275 240.2875)
+		(at -227.9125 36.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D36"
@@ -13625,7 +13625,7 @@
 		(at -257.4925 47.625)
 		(descr "Footprint for Cherry MX style switches with Kailh hotswap socket")
 		(property "Reference" "MX47"
-			(at -4.25 -1.75 0)
+			(at -96.55 -23.475 0)
 			(layer "F.SilkS")
 			(uuid "02930a64-f845-4f49-9c62-8dbc8f48a7ed")
 			(effects
@@ -13636,7 +13636,7 @@
 			)
 		)
 		(property "Value" "MX_SW_HS"
-			(at 0 0 0)
+			(at -92.3 -21.725 0)
 			(layer "F.Fab")
 			(uuid "0f724927-a6af-4c63-a158-540762c36b3a")
 			(effects
@@ -14115,7 +14115,7 @@
 			(uuid "22b3159e-1ef6-45d9-97c1-77aa1c94a2b4")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0.5 -4.5 0)
+			(at -91.8 -26.225 0)
 			(layer "F.Fab")
 			(uuid "e6c28f68-7d63-4b70-ab02-68e6c1245a3d")
 			(effects
@@ -14224,7 +14224,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "32e45451-3c3a-41e4-8321-35589e1233b8")
-		(at -193.735 272.2375)
+		(at -90.6025 17.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D79"
@@ -14526,7 +14526,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "3366c342-f79f-4402-bcf3-34c2a1a4caf5")
-		(at -204.505 254.4875)
+		(at -254.6025 74.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D57"
@@ -14828,7 +14828,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "343a61d6-a83b-4fe8-a970-5cb56c2e874b")
-		(at -215.275 289.9875)
+		(at -204.9125 55.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D50"
@@ -15732,7 +15732,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "35ca2115-cf74-47e9-a71e-eec4d23a5044")
-		(at -193.735 265.1375)
+		(at -89.9125 74.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D77"
@@ -16034,7 +16034,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "35e81548-ed21-45eb-90a5-3e88e047b225")
-		(at -204.505 236.7375)
+		(at -165.9125 55.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D52"
@@ -16336,7 +16336,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "362dc660-5cdd-4433-ae5d-d282f0199961")
-		(at -236.815 272.2375)
+		(at -184.9125 -1.1)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D11"
@@ -17842,7 +17842,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "407a61a9-d1b3-43b5-9cd3-1651067d8b82")
-		(at -215.275 286.4375)
+		(at -223.4125 55.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D49"
@@ -18144,7 +18144,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "411ef82f-6139-45a6-94bd-d4ee28538000")
-		(at -236.815 258.0375)
+		(at -261.1025 -1.1)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D7"
@@ -20854,7 +20854,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "492e3585-9c6c-49b7-839a-f81a659681a9")
-		(at -236.815 286.4375)
+		(at -370.6025 17.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D15"
@@ -22518,13 +22518,13 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "4c7f9582-7d56-4360-b0ba-62bca6e50d6d")
-		(at -226.045 243.8375)
+		(at -270.4125 17.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D20"
 			(at 3.81 -2.12 0)
 			(layer "F.SilkS")
-			(uuid "6515a5ee-66e4-4e60-8ac4-17d4dfc5862d")
+			(uuid "e7014a5d-1a9d-4650-9331-98e316b41612")
 			(effects
 				(font
 					(size 1 1)
@@ -22535,7 +22535,7 @@
 		(property "Value" "D"
 			(at 3.81 2.12 0)
 			(layer "F.Fab")
-			(uuid "735151e6-bb5e-408f-b49c-6b57112c838d")
+			(uuid "78575628-564d-40bc-aaf1-788ecd0f4231")
 			(effects
 				(font
 					(size 1 1)
@@ -22547,7 +22547,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e46cb7e0-068e-4e33-adf3-372e9397f4a4")
+			(uuid "6cdb596f-31e0-4c7f-948d-c9c75bbf8a24")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22558,7 +22558,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8a9004bf-04d3-4724-bae1-a743ddeaf2e2")
+			(uuid "3adee5ea-42d9-4030-9b62-1ada2cd4fd7a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22820,13 +22820,13 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "4d881db4-4ad4-4051-9ae2-58a81e75b5a4")
-		(at -226.045 250.9375)
+		(at -232.4125 17.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D22"
 			(at 3.81 -2.12 0)
 			(layer "F.SilkS")
-			(uuid "c8736036-a160-4ef1-9526-dafbb32314b1")
+			(uuid "b3d00ee2-f7a3-4870-8a72-8ad048743c82")
 			(effects
 				(font
 					(size 1 1)
@@ -22837,7 +22837,7 @@
 		(property "Value" "D"
 			(at 3.81 2.12 0)
 			(layer "F.Fab")
-			(uuid "a0b5b044-0057-40ec-9f12-07e1ffdb5218")
+			(uuid "24b487bd-f49a-4d83-b5a3-cca0dda7524d")
 			(effects
 				(font
 					(size 1 1)
@@ -22849,7 +22849,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2716ab4a-a967-4750-87a9-9fd0adf816f1")
+			(uuid "288ac1de-acba-4368-b55a-c088386f7185")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22860,7 +22860,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d804baa2-bdfc-43f2-a6e9-14df73ee8b92")
+			(uuid "157ea0d6-09a5-4e1e-8d9c-7edd4a49cab8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23122,7 +23122,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "4f5c75fe-3c1c-4804-9cfa-18196cab064d")
-		(at -236.815 289.9875)
+		(at -347.1025 17.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D16"
@@ -25832,7 +25832,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "59d64f0f-9006-4ea4-9244-f621d8251d49")
-		(at -236.815 250.9375)
+		(at -299.2925 -1.1)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D5"
@@ -26736,7 +26736,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "5b100728-152f-44ed-8a89-86688375bd54")
-		(at -204.505 258.0375)
+		(at -184.9125 74.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D58"
@@ -28400,7 +28400,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "5d3556ed-03c5-4c16-9ce4-ce086f42903c")
-		(at -204.505 250.9375)
+		(at -326.1025 74.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D56"
@@ -32314,11 +32314,11 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "6438443d-6daa-4135-a6b0-2fdeed63780a")
-		(at -215.275 268.6875)
+		(at -318.6025 55.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D44"
-			(at 3.81 -2.12 0)
+			(at 3.9825 -1.7575 0)
 			(layer "F.SilkS")
 			(uuid "3de3ac0c-58a6-49bd-b584-5d8809ba37ac")
 			(effects
@@ -32545,7 +32545,7 @@
 			(uuid "89f29892-1b98-4c67-a180-08c0638214b2")
 		)
 		(fp_text user "K"
-			(at 0 -1.8 0)
+			(at 0.1725 -1.4375 0)
 			(layer "F.SilkS")
 			(uuid "1f8a4584-22e9-49ad-b243-43f57703f6a7")
 			(effects
@@ -32556,7 +32556,7 @@
 			)
 		)
 		(fp_text user "K"
-			(at 0 -1.8 0)
+			(at 0.1725 -1.4375 0)
 			(layer "F.Fab")
 			(uuid "d9f855f5-d712-4b22-b192-440caa3b04bd")
 			(effects
@@ -33820,7 +33820,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "65c40efb-9ed8-4cb2-8041-c6ceaf0583ab")
-		(at -204.505 286.4375)
+		(at -280.4125 -36.6)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D66"
@@ -34122,7 +34122,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "66b76d92-27e8-443f-89a9-af76edc39b01")
-		(at -193.735 247.3875)
+		(at -146.6025 -36.6)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D72"
@@ -34424,7 +34424,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "6813025a-1225-451a-8732-e246fdb6ad6c")
-		(at -226.045 240.2875)
+		(at -289.9125 17.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D19"
@@ -35328,7 +35328,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "6901457e-1190-4b81-900f-9deb38d9be8a")
-		(at -226.045 261.5875)
+		(at -175.6025 17.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D25"
@@ -36229,6 +36229,429 @@
 			)
 		)
 	)
+	(footprint "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
+		(layer "F.Cu")
+		(uuid "6b52f31a-1ec2-406b-a51c-534bda2be323")
+		(at -92.7675 -48.475)
+		(descr "Alps rotary encoder, EC11E... with switch, vertical shaft, http://www.alps.com/prod/info/E/HTML/Encoder/Incremental/EC11/EC11E15204A3.html")
+		(tags "rotary encoder")
+		(property "Reference" "SW1"
+			(at 2.8 -4.7 0)
+			(layer "F.SilkS")
+			(uuid "b1298402-8bbe-4770-be73-000deaedb108")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "RotaryEncoder_Switch"
+			(at 7.5 10.4 0)
+			(layer "F.Fab")
+			(uuid "e18c3a83-207d-456e-8ac6-61ad559c9acd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e57efdb3-50c1-4ba0-b913-52e662d833f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae584902-f01d-4156-92b2-f8be1ed56497")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "RotaryEncoder*Switch*")
+		(path "/5af03e8f-b1ff-44c9-9364-343fc80b85d9")
+		(sheetname "/")
+		(sheetfile "Me-Board.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "A" "C" "B" "S1" "S2")
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.3 -1.6)
+			(end 0.3 -1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9f9be203-472c-4c1e-a9aa-6636002ccf91")
+		)
+		(fp_line
+			(start 0 -1.3)
+			(end -0.3 -1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7f531078-3765-48df-89c6-e87c0d17b265")
+		)
+		(fp_line
+			(start 0.3 -1.6)
+			(end 0 -1.3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0a9c95e0-0fc5-4a3a-958c-8391a34d0828")
+		)
+		(fp_line
+			(start 1.4 -3.4)
+			(end 1.4 8.4)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ee45090c-211f-47a8-90fb-0af099175dd3")
+		)
+		(fp_line
+			(start 5.5 -3.4)
+			(end 1.4 -3.4)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f2899198-e138-4d9a-9ac0-83557ec69a89")
+		)
+		(fp_line
+			(start 5.5 8.4)
+			(end 1.4 8.4)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "38e4c8da-5f74-4823-a0be-eaed97afe9ed")
+		)
+		(fp_line
+			(start 7 2.5)
+			(end 8 2.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "98f3ef52-4354-4c8b-baf8-4c478b27e6e6")
+		)
+		(fp_line
+			(start 7.5 2)
+			(end 7.5 3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "73e09d3c-7c33-43a3-943f-1faacabe13c8")
+		)
+		(fp_line
+			(start 9.5 -3.4)
+			(end 13.6 -3.4)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "76954314-9784-434b-9b13-68b3ba7e6ba0")
+		)
+		(fp_line
+			(start 13.6 -3.4)
+			(end 13.6 -1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "aa46cfa5-b167-42ef-ac99-4cd0bce8a011")
+		)
+		(fp_line
+			(start 13.6 1.2)
+			(end 13.6 3.8)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5edacbdd-809e-47a5-9467-dac04b3d3570")
+		)
+		(fp_line
+			(start 13.6 6)
+			(end 13.6 8.4)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "607e1115-5aec-4e2e-af11-ddf6c5686aaf")
+		)
+		(fp_line
+			(start 13.6 8.4)
+			(end 9.5 8.4)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "53453d2c-d9ab-4753-b244-8485ae804386")
+		)
+		(fp_circle
+			(center 7.5 2.5)
+			(end 10.5 2.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "a02e2512-410c-42f1-8caa-e4717b52eb41")
+		)
+		(fp_line
+			(start -1.5 -4.6)
+			(end -1.5 9.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "b9d967aa-b5a9-4637-a467-e60df94fa78d")
+		)
+		(fp_line
+			(start -1.5 -4.6)
+			(end 16 -4.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7a6961d6-1c2a-462e-8677-862cff61509b")
+		)
+		(fp_line
+			(start 16 9.6)
+			(end -1.5 9.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "4d2430ef-6366-44c3-b611-57decc8ac7bb")
+		)
+		(fp_line
+			(start 16 9.6)
+			(end 16 -4.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "dc8081f3-a209-4c0a-8939-07659c5729bd")
+		)
+		(fp_line
+			(start 1.5 -2.2)
+			(end 2.5 -3.3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "802dd4fb-d325-4d48-b1fa-0edd17b80b2c")
+		)
+		(fp_line
+			(start 1.5 8.3)
+			(end 1.5 -2.2)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "273aa0eb-327c-4bc8-892d-06e8f99f5b8a")
+		)
+		(fp_line
+			(start 2.5 -3.3)
+			(end 13.5 -3.3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3abba7b9-58a2-47c7-8edc-20476373c755")
+		)
+		(fp_line
+			(start 4.5 2.5)
+			(end 10.5 2.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a9123c1e-e3e6-4f8c-8841-c525a9add998")
+		)
+		(fp_line
+			(start 7.5 -0.5)
+			(end 7.5 5.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a8571f33-8e6b-45ed-9b2a-88f8bb23a039")
+		)
+		(fp_line
+			(start 13.5 -3.3)
+			(end 13.5 8.3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "65936807-bc8e-4e5c-98c0-a6495331594d")
+		)
+		(fp_line
+			(start 13.5 8.3)
+			(end 1.5 8.3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "374b802a-1305-4fd4-b23b-0dcd2a3789f9")
+		)
+		(fp_circle
+			(center 7.5 2.5)
+			(end 10.5 2.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "2b8c7988-2e10-4838-aafa-f8a60a6783af")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 11.1 6.3 0)
+			(layer "F.Fab")
+			(uuid "8fd24fbe-4ce2-4f8f-b00f-9d5216064623")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "A" thru_hole rect
+			(at 0 0)
+			(size 2 2)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "ENC_A")
+			(pinfunction "A_A")
+			(pintype "passive")
+			(uuid "cb6224d4-5bf2-4aee-8001-bbb1f425a3f4")
+		)
+		(pad "B" thru_hole circle
+			(at 0 5)
+			(size 2 2)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "ENC_B")
+			(pinfunction "B_B")
+			(pintype "passive")
+			(uuid "09364dab-155c-4f9c-aedd-f294f2017250")
+		)
+		(pad "C" thru_hole circle
+			(at 0 2.5)
+			(size 2 2)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pinfunction "C_C")
+			(pintype "passive")
+			(uuid "42d0546f-3f94-47d6-b499-fadabdf67a6a")
+		)
+		(pad "MP" thru_hole rect
+			(at 7.5 -3.1)
+			(size 3.2 2)
+			(drill oval 2.8 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "34de6fcd-f77f-4953-965e-df66b738c5fb")
+		)
+		(pad "MP" thru_hole rect
+			(at 7.5 8.1)
+			(size 3.2 2)
+			(drill oval 2.8 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "cc10d23d-41ca-48bf-9dea-c1293438e6fa")
+		)
+		(pad "S1" thru_hole circle
+			(at 14.5 5)
+			(size 2 2)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D82-A)")
+			(pinfunction "S1_S1")
+			(pintype "passive")
+			(uuid "a39b765b-beb0-4de6-a1e9-c82e44434b33")
+		)
+		(pad "S2" thru_hole circle
+			(at 14.5 0)
+			(size 2 2)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "ColumnRight")
+			(pinfunction "S2_S2")
+			(pintype "passive")
+			(uuid "86b03cb6-14f4-4dcc-a22d-19b378c05865")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Rotary_Encoder.3dshapes/RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1.75u"
 		(layer "F.Cu")
 		(uuid "6c25c4b0-334e-4f48-80a1-dbb55587d4aa")
@@ -36834,7 +37257,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "6ca9fef7-1f7e-4d36-b431-065c31ebadcd")
-		(at -236.815 268.6875)
+		(at -203.4125 -1.1)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D10"
@@ -38737,7 +39160,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "719b85af-9de0-4069-a697-aed064ec27be")
-		(at -204.505 282.8875)
+		(at -299.4125 -36.6)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D65"
@@ -39039,7 +39462,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "73a4d474-4b12-4bb3-bda1-c277c725fdd0")
-		(at -236.815 282.8875)
+		(at -118.4125 -1.1)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D14"
@@ -40101,7 +40524,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "77e0cc8d-3985-4ba4-85c4-b7deb15ab22c")
-		(at -193.735 261.5875)
+		(at -109.1025 74.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D76"
@@ -42209,7 +42632,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "79639ccc-0493-443d-b73c-dd969b7bc957")
-		(at -215.275 243.8375)
+		(at -209.4125 36.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D37"
@@ -42511,7 +42934,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "7a301982-c9fb-4d0d-9e61-619d1a5877dd")
-		(at -226.045 293.5375)
+		(at -265.9125 36.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D34"
@@ -43415,7 +43838,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "7bc82f4c-4220-47c3-ad8a-eaf5e897d056")
-		(at -226.045 268.6875)
+		(at -137.1025 17.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D27"
@@ -43668,7 +44091,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 4.11 0 0)
+			(at 4.31 0 0)
 			(layer "F.Fab")
 			(uuid "ed995b24-8975-47fc-ac8f-fd7ed0342e97")
 			(effects
@@ -43875,7 +44298,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "7ec3d1a1-f135-45b7-a06f-ce1a5153e591")
-		(at -193.735 275.7875)
+		(at -90.1025 36.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D80"
@@ -45381,13 +45804,13 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "82418335-569f-4a31-ac11-3a827b270e0f")
-		(at -226.045 247.3875)
+		(at -251.4125 17.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D21"
 			(at 3.81 -2.12 0)
 			(layer "F.SilkS")
-			(uuid "b0575b4d-1624-4a91-8cb3-b8e096a43d88")
+			(uuid "cfc5beed-f965-4991-aafa-41af79dea332")
 			(effects
 				(font
 					(size 1 1)
@@ -45398,7 +45821,7 @@
 		(property "Value" "D"
 			(at 3.81 2.12 0)
 			(layer "F.Fab")
-			(uuid "692a4905-0597-4eb0-b4d3-f4af4fcaead6")
+			(uuid "8239fd29-83a0-4eb1-a2ce-5f26f010c1ba")
 			(effects
 				(font
 					(size 1 1)
@@ -45410,7 +45833,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5ae8d788-8d5a-4e64-99f8-aa1528038d5e")
+			(uuid "277c8d13-5cd8-4afb-b28e-d8fc3fe84815")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -45421,7 +45844,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d8957c58-cf05-46e4-8e3a-58e592743cb2")
+			(uuid "36b5dc2a-3fe0-4102-b82a-3c451caba9bc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -45683,7 +46106,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "82b82ae7-718f-4c42-8bbc-f89dd18d6a5b")
-		(at -215.275 258.0375)
+		(at -120.4125 36.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D41"
@@ -49153,7 +49576,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "992cc099-c36e-4195-b41c-4ffb672a9ddf")
-		(at -226.045 275.7875)
+		(at -368.1025 36.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D29"
@@ -50215,7 +50638,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "99cf2968-ccd5-4f41-85b4-326b68f8b9dc")
-		(at -204.505 240.2875)
+		(at -137.9125 55.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D53"
@@ -51119,7 +51542,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "9a5160c0-03cc-4ff0-8eba-f16f773d2ad1")
-		(at -236.815 247.3875)
+		(at -318.1025 -1.1)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D4"
@@ -53099,7 +53522,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "a20803a3-ffd3-4d55-befc-41baa7c894ea")
-		(at -226.045 286.4375)
+		(at -304.1025 36.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D32"
@@ -53401,13 +53824,13 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "a21e8fb8-81ee-4e06-bf26-282563a4c107")
-		(at -368.4825 -1.1 180)
+		(at -376.1025 -1.1)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D1"
 			(at 3.81 -2.12 0)
 			(layer "F.SilkS")
-			(uuid "61d38dd3-dafd-4f6c-aa48-96e7681e0f3f")
+			(uuid "7ab24cc0-02c4-4e09-93b7-5e74be92798e")
 			(effects
 				(font
 					(size 1 1)
@@ -53418,7 +53841,7 @@
 		(property "Value" "D"
 			(at 3.81 2.12 0)
 			(layer "F.Fab")
-			(uuid "1a863e54-8792-4b65-bb29-bfca5118af84")
+			(uuid "69b0b62c-a148-4a1c-b1c9-c74d16fdf398")
 			(effects
 				(font
 					(size 1 1)
@@ -53430,7 +53853,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2db3b36b-ac79-48a0-b2e1-b2b1776a4535")
+			(uuid "eb6c23d5-1c92-4834-820b-ac20094cd2eb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -53441,7 +53864,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6e3fbefb-0d89-4f0a-8b3b-b6f5fa5dca14")
+			(uuid "c4491eec-28f7-482a-b32c-75ecae769c59")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -53461,7 +53884,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -53474,7 +53897,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -53499,34 +53922,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 6.58 0)
-			(end 5.93 0)
+			(start 1.04 0)
+			(end 1.69 0)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "9469dc5e-9775-40fc-99a8-8d31ceb76328")
-		)
-		(fp_line
-			(start 2.53 -1.12)
-			(end 2.53 1.12)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "f9bb2c18-e699-4f4c-be15-9f7f62f5b568")
-		)
-		(fp_line
-			(start 2.41 -1.12)
-			(end 2.41 1.12)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "af50e450-fe5a-4515-a1c6-8f81e6d0a6e5")
+			(uuid "657a5091-8f6f-4c18-9ba6-768b6af1d38f")
 		)
 		(fp_line
 			(start 2.29 -1.12)
@@ -53539,14 +53942,34 @@
 			(uuid "1cd2d09b-1f65-41d8-8649-137d788e8827")
 		)
 		(fp_line
-			(start 1.04 0)
-			(end 1.69 0)
+			(start 2.41 -1.12)
+			(end 2.41 1.12)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "657a5091-8f6f-4c18-9ba6-768b6af1d38f")
+			(uuid "af50e450-fe5a-4515-a1c6-8f81e6d0a6e5")
+		)
+		(fp_line
+			(start 2.53 -1.12)
+			(end 2.53 1.12)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f9bb2c18-e699-4f4c-be15-9f7f62f5b568")
+		)
+		(fp_line
+			(start 6.58 0)
+			(end 5.93 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9469dc5e-9775-40fc-99a8-8d31ceb76328")
 		)
 		(fp_rect
 			(start 1.69 -1.12)
@@ -53571,34 +53994,14 @@
 			(uuid "2327f62f-1ff4-4ca5-bcd7-e2ef11028ed0")
 		)
 		(fp_line
-			(start 7.62 0)
-			(end 5.81 0)
+			(start 0 0)
+			(end 1.81 0)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "726ae6d3-660e-4853-8019-ae6f808fb69b")
-		)
-		(fp_line
-			(start 2.51 -1)
-			(end 2.51 1)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "9814392c-203b-49f5-a9e8-786bd9a2b700")
-		)
-		(fp_line
-			(start 2.41 -1)
-			(end 2.41 1)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "81367729-b0f5-404e-8b5e-5290fe47e816")
+			(uuid "18da9dad-1fe2-4851-8580-5bff20541fd5")
 		)
 		(fp_line
 			(start 2.31 -1)
@@ -53611,14 +54014,34 @@
 			(uuid "6b0c1119-f3da-4d98-8c9b-d0b08dd06860")
 		)
 		(fp_line
-			(start 0 0)
-			(end 1.81 0)
+			(start 2.41 -1)
+			(end 2.41 1)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "18da9dad-1fe2-4851-8580-5bff20541fd5")
+			(uuid "81367729-b0f5-404e-8b5e-5290fe47e816")
+		)
+		(fp_line
+			(start 2.51 -1)
+			(end 2.51 1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "9814392c-203b-49f5-a9e8-786bd9a2b700")
+		)
+		(fp_line
+			(start 7.62 0)
+			(end 5.81 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "726ae6d3-660e-4853-8019-ae6f808fb69b")
 		)
 		(fp_rect
 			(start 1.81 -1)
@@ -53642,17 +54065,6 @@
 				)
 			)
 		)
-		(fp_text user "${REFERENCE}"
-			(at 4.11 0 0)
-			(layer "F.Fab")
-			(uuid "08e436b5-1669-4120-ba1b-f9da431034fe")
-			(effects
-				(font
-					(size 0.8 0.8)
-					(thickness 0.12)
-				)
-			)
-		)
 		(fp_text user "K"
 			(at 0 -1.8 0)
 			(layer "F.Fab")
@@ -53664,8 +54076,19 @@
 				)
 			)
 		)
+		(fp_text user "${REFERENCE}"
+			(at 4.11 0 0)
+			(layer "F.Fab")
+			(uuid "08e436b5-1669-4120-ba1b-f9da431034fe")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
 		(pad "1" thru_hole roundrect
-			(at 0 0 180)
+			(at 0 0)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -53677,7 +54100,7 @@
 			(uuid "31667e61-e3aa-4f29-a23b-6c958620dfea")
 		)
 		(pad "2" thru_hole circle
-			(at 7.62 0 180)
+			(at 7.62 0)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -53703,7 +54126,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "a424276d-995f-4965-85dd-143e7acb0574")
-		(at -236.815 293.5375)
+		(at -328.1025 17.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D17"
@@ -55367,7 +55790,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "a6d721d4-9981-46b5-a1c0-163b5eeea0b6")
-		(at -204.505 247.3875)
+		(at -349.6025 74.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D55"
@@ -55669,13 +56092,13 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "a6fce866-2d7f-48b5-bcb6-ce1bd2e0800a")
-		(at -226.045 236.7375)
+		(at -308.9125 17.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D18"
 			(at 3.81 -2.12 0)
 			(layer "F.SilkS")
-			(uuid "0ae1fd96-47d7-4813-bea0-bf9bf86c41e5")
+			(uuid "f0abc3c6-ade5-4f82-bbdf-d0e8bd9bc459")
 			(effects
 				(font
 					(size 1 1)
@@ -55686,7 +56109,7 @@
 		(property "Value" "D"
 			(at 3.81 2.12 0)
 			(layer "F.Fab")
-			(uuid "d9389f0e-38a4-44c8-ac6e-2616bb21fa39")
+			(uuid "e4e68ef3-f745-4b43-b556-65ecf4e0c27f")
 			(effects
 				(font
 					(size 1 1)
@@ -55698,7 +56121,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e5756239-b081-4d78-a438-f124966d75cc")
+			(uuid "41d0426b-9500-4131-83ae-217757ca9834")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -55709,7 +56132,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8dc5dd3b-4209-4171-9db0-effd2967281c")
+			(uuid "0f3897a6-4c26-4bc1-8e0c-363d43220bb8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -55971,7 +56394,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "aa98cf54-4726-4a68-ae84-2e79814c7745")
-		(at -204.505 265.1375)
+		(at -147.4125 74.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D60"
@@ -56273,7 +56696,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "ab419ea7-8b67-4dd6-ae73-2b444a93d4b2")
-		(at -226.045 265.1375)
+		(at -156.1025 17.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D26"
@@ -60789,7 +61212,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "b57224f3-f88e-4514-9d48-7a0f5b9b15da")
-		(at -215.275 282.8875)
+		(at -242.6025 55.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D48"
@@ -61249,7 +61672,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "b99c7907-3146-4faa-8067-ea9829afc367")
-		(at -215.275 265.1375)
+		(at -337.1025 55.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D43"
@@ -61551,7 +61974,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "bbfd141d-075f-409a-b1ad-491ed4f94137")
-		(at -236.815 265.1375)
+		(at -222.4125 -1.1)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D9"
@@ -62455,7 +62878,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "bcd048ef-433d-4d10-bad1-c29099044cf2")
-		(at -226.045 282.8875)
+		(at -322.7925 36.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D31"
@@ -65562,7 +65985,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "ca385520-e6a6-428a-98ce-3d39dd526f2f")
-		(at -193.735 279.3375)
+		(at -90.4125 55.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D81"
@@ -66022,7 +66445,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "caf12d82-bc3b-453e-a601-d9f2e32820be")
-		(at -236.815 240.2875)
+		(at -356.6025 -1.1)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D2"
@@ -66926,7 +67349,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "cf20b9bb-dc29-41f6-bf0a-e7042dfc9eda")
-		(at -204.505 275.7875)
+		(at -337.1025 -36.6)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D63"
@@ -67228,7 +67651,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "cf428452-ce32-40fd-968b-8f3d79b1cf6e")
-		(at -204.505 289.9875)
+		(at -251.9125 -36.6)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D67"
@@ -68289,8 +68712,310 @@
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
+		(uuid "d4d319e2-57c9-4586-a8ec-d2c18c7485b4")
+		(at -89.1025 -36.6)
+		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
+		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
+		(property "Reference" "D82"
+			(at 3.81 -2.12 0)
+			(layer "F.SilkS")
+			(uuid "9f47b6fa-d2c3-477f-b25d-dbe6b85417db")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 3.81 2.12 0)
+			(layer "F.Fab")
+			(uuid "f7903b4e-d385-4648-a62c-5b2c244ebc9f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b7aa958-a441-43b2-9ec6-b5b0e7dc165c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "748fe290-1973-47fa-95ba-99067b874889")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "diode/THT"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "40fa2963-6b0a-4ffe-8f12-d27c6b97aa37")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6eaf26a3-6c4e-4863-86d8-df3c43338cf7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5368c9b7-aa90-49f0-a56d-b6d7c4894262")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
+		(path "/31197d7c-9272-4a9f-a762-e4ea3e684a6a")
+		(sheetname "/")
+		(sheetfile "Me-Board.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 1.04 0)
+			(end 1.69 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "361ae94b-a3ef-4e9f-93b6-28fbbd0ad219")
+		)
+		(fp_line
+			(start 2.29 -1.12)
+			(end 2.29 1.12)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9ed420f8-cf28-45da-8927-508e4fd4f169")
+		)
+		(fp_line
+			(start 2.41 -1.12)
+			(end 2.41 1.12)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5c4564bb-9fe8-46e0-be2b-4b00210fa5af")
+		)
+		(fp_line
+			(start 2.53 -1.12)
+			(end 2.53 1.12)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "72c0f158-70d1-4859-9b1e-d9419d506d43")
+		)
+		(fp_line
+			(start 6.58 0)
+			(end 5.93 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "76b102e1-0796-445c-a722-1cd18c84ba88")
+		)
+		(fp_rect
+			(start 1.69 -1.12)
+			(end 5.93 1.12)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "afd2eb3c-7d2c-4a43-ab6d-87e75d725b1a")
+		)
+		(fp_rect
+			(start -1.05 -1.25)
+			(end 8.67 1.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "e6661b2e-5b1b-4ef3-aa39-c211694e2afc")
+		)
+		(fp_line
+			(start 0 0)
+			(end 1.81 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f19b452c-29b6-4b56-a51a-51e2382b39d7")
+		)
+		(fp_line
+			(start 2.31 -1)
+			(end 2.31 1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cdf871a5-c464-4044-a37e-1581b529e280")
+		)
+		(fp_line
+			(start 2.41 -1)
+			(end 2.41 1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "272733b8-3395-44e5-8673-df5e9598b54f")
+		)
+		(fp_line
+			(start 2.51 -1)
+			(end 2.51 1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b9e6b65f-656d-4bb4-850f-06482539774a")
+		)
+		(fp_line
+			(start 7.62 0)
+			(end 5.81 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "9a973746-4e1a-4e64-8a57-b5d38b6dcc0c")
+		)
+		(fp_rect
+			(start 1.81 -1)
+			(end 5.81 1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "01ed9f78-4ddf-49a6-9c99-3b43a8544711")
+		)
+		(fp_text user "K"
+			(at 0 -1.8 0)
+			(layer "F.SilkS")
+			(uuid "266fd0cb-a424-4acd-a365-06d33dd9d955")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(fp_text user "K"
+			(at 0 -1.8 0)
+			(layer "F.Fab")
+			(uuid "2dde71c8-4622-4ef4-a897-68cfde0d489a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.11 0 0)
+			(layer "F.Fab")
+			(uuid "a0fcf57d-08dc-4803-a139-fe1e3eee4190")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(pad "1" thru_hole roundrect
+			(at 0 0)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.15625)
+			(net "RowFn")
+			(pinfunction "K_1")
+			(pintype "passive")
+			(uuid "67e6d0b7-359e-4b53-9830-505ced2b154c")
+		)
+		(pad "2" thru_hole circle
+			(at 7.62 0)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D82-A)")
+			(pinfunction "A_2")
+			(pintype "passive")
+			(uuid "e3ee33ff-7f31-4ad0-a72b-5286967f8744")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(layer "F.Cu")
 		(uuid "d8c52578-17f6-477b-9081-b7f9060eaa0b")
-		(at -193.735 250.9375)
+		(at -127.9125 -36.6)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D73"
@@ -68592,7 +69317,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "d93c8cb2-e481-4491-96a1-e31ab31347de")
-		(at -215.275 250.9375)
+		(at -171.4125 36.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D39"
@@ -69496,7 +70221,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "da549a32-41b3-47c1-8899-efa0ba3e4668")
-		(at -193.735 243.8375)
+		(at -166.1025 -36.6)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D71"
@@ -70400,7 +71125,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "dd61c9a2-5f11-49d0-87a4-870023739f5f")
-		(at -236.815 279.3375)
+		(at -147.4125 -1.1)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D13"
@@ -70702,7 +71427,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "df4ff8c1-ced6-4b24-bff5-3e22c013a318")
-		(at -236.815 243.8375)
+		(at -337.1025 -1.1)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D3"
@@ -71004,7 +71729,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "e0fcad1a-ef90-45a3-9f0a-8f6ff6266321")
-		(at -204.505 272.2375)
+		(at -375.1025 -36.6)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D62"
@@ -71703,7 +72428,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "e398e2f1-31c1-4428-a97c-2c2a89aeedb6")
-		(at -193.735 240.2875)
+		(at -195.1025 -36.6)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D70"
@@ -73367,7 +74092,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "e8e4a961-18f8-410f-8c71-3749caf4d45a")
-		(at -226.045 289.9875)
+		(at -284.6025 36.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D33"
@@ -73669,7 +74394,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "e9d0e331-bc55-4561-8afa-f3629fe49ef2")
-		(at -215.275 279.3375)
+		(at -261.6025 55.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D47"
@@ -73971,7 +74696,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "e9ded2ec-d4b7-4d60-a4cf-0efd663fd3f5")
-		(at -236.815 275.7875)
+		(at -166.4125 -1.1)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D12"
@@ -74875,7 +75600,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "ecc5d569-062c-4149-bfcb-16de18e6f5b1")
-		(at -215.275 272.2375)
+		(at -299.1025 55.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D45"
@@ -75177,7 +75902,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "ee4f083c-579f-4273-b2bf-c44f5fd13453")
-		(at -215.275 247.3875)
+		(at -189.6025 36.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D38"
@@ -75479,7 +76204,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "f5e2bf92-ca34-499a-b50d-f282db3a5282")
-		(at -193.735 268.6875)
+		(at -89.6025 -1.1)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D78"
@@ -76383,7 +77108,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "f88fb354-4f2b-440d-8002-5e521bf35ff9")
-		(at -226.045 279.3375)
+		(at -342.2925 36.9)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D30"
@@ -76685,7 +77410,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "fab12add-557a-4991-8988-9dd87fc8698f")
-		(at -204.505 293.5375)
+		(at -232.9125 -36.6)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D68"
@@ -79047,9 +79772,9 @@
 			(size 0.3 1.55)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U1-PA6-Pad22)")
+			(net "ENC_A")
 			(pinfunction "PA6_22")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "4ccda63b-7ed5-4516-b4aa-fb56852880bb")
 		)
 		(pad "23" smd roundrect
@@ -79057,9 +79782,9 @@
 			(size 0.3 1.55)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U1-PA7-Pad23)")
+			(net "ENC_B")
 			(pinfunction "PA7_23")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "9cbf0700-0195-4f28-9bb9-60d3641fcb25")
 		)
 		(pad "24" smd roundrect
@@ -80659,6 +81384,18 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(gr_rect
+		(start -386.2925 -62.1)
+		(end -69.7925 81.4)
+		(radius 5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "438713db-ae1a-4e08-af1a-b7c491bd15fd")
 	)
 	(embedded_fonts no)
 )
