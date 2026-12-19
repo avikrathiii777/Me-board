@@ -24,3 +24,10 @@ _autosave-*
 *.out
 *.log
 Me-Board/marbastlib/
+# FreeCAD project and backup files
+*.FCStd
+*.fcstd
+*.FCBak
+*.fcbak
+*.FCStd[0-9]*
+
